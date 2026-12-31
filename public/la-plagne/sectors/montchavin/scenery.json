@@ -1,0 +1,25 @@
+{
+  "villages": [[2827,6126,225],[2235,5557,287]],
+  "landmarks": [
+    {"at":[2827,6126],"model":"residence","front":178,"name":"Montchavin","type":"village","clearance":15,"distant":true,"w":25,"d":11,"floors":3,"style":"hamlet"},
+    {"at":[2235,5557],"model":"residence","front":168,"name":"Les Coches","type":"village","clearance":29,"distant":true,"w":49,"d":14,"floors":5,"style":"gable"},
+    {"at":[1751,3854],"model":"terrace","front":128,"name":"Plan Bois","type":"hut","clearance":14},
+    {"at":[3044,1920],"model":"terrace","front":285,"name":"Les Bauches","type":"hut","clearance":16},
+    {"at":[2475,4518],"model":"picnic","front":317,"name":"Les Pierres Blanches","type":"picnic","clearance":6},
+    {"at":[1627,2558],"model":"cairn","front":39,"name":"Dos Rond","type":"summit","clearance":5}
+  ],
+  "features": [
+    {"at":[2563,5337],"model":"residence","front":202,"clearance":22,"w":34,"d":11,"floors":3,"style":"hamlet"},
+    {"at":[2808,6180],"model":"chapel","front":82,"clearance":8,"distant":true},
+    {"at":[3078.6,4922.3],"model":"vanoise","front":263.75,"name":"Vanoise Express","clearance":21,"distant":true},
+    {"at":[4937.35,5125.5],"model":"vanoise","front":83.75,"name":"Plan Peisey","clearance":21,"distant":true,"peisey":true},
+    {"at":[2923,4799],"model":"squirrel","front":182,"clearance":6,"photo":{"id":"hazel","name":"The red squirrel","aim":[0.13,2.17,1.31],"detail":"Left of Mont Blanc on the approach to Vanoise Express"}},
+    {"at":[1940,2729],"model":"banner","front":205,"name":"Riders Nation","clearance":6},
+    {"at":[2055,2849],"model":"rail","front":167,"clearance":8},
+    {"at":[2184,2931],"model":"rail","front":235,"clearance":8},
+    {"at":[2009,2539],"model":"banner","front":285,"name":"Boardercross","clearance":6},
+    {"at":[2095,2629],"model":"banner","front":200,"clearance":6},
+    {"at":[2223,2732],"model":"banner","front":285,"clearance":6},
+    {"model":"schoolBelt","at":[2637.2,5354.9],"clearance":0,"source":"8b72ade10ca0b5f2a374ba0bf3b1ed27290b12de","path":[[2626.7,5361.9],[2647.8,5347.9]],"name":"École de ski"}
+  ]
+}

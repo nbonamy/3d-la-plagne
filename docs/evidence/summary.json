@@ -1,0 +1,564 @@
+{
+  "build": "e87d4674f21b7eb89091",
+  "packages": {
+    "@nbonamy/3d-engine-snow": "aeb10e89522f44226e52",
+    "@nbonamy/3d-snow-sim": "86013977cff96e25139c"
+  },
+  "browsers": {
+    "chromium": "160.0.8195.19",
+    "webkit": "27.2"
+  },
+  "profiles": {
+    "chromium-hdr-skis": {
+      "metres": 38344.03,
+      "vertical": 6973.61,
+      "boardings": 20,
+      "pistes": 37,
+      "photosRestored": 10
+    },
+    "chromium-basic-skis-connections": {
+      "metres": 50945.5,
+      "vertical": 9051.52,
+      "boardings": 29,
+      "pistes": 47,
+      "bonusVertical": 10320.63,
+      "bonusMetres": 6551.99
+    },
+    "chromium-basic-skis-guide": {
+      "metres": 32831.87,
+      "vertical": 5453.72,
+      "boardings": 16,
+      "pistes": 33,
+      "searches": 4
+    },
+    "chromium-basic-skis-day": {
+      "metres": 242984.72,
+      "vertical": 44359.31,
+      "boardings": 188,
+      "pistes": 139,
+      "lifts": 76,
+      "stars": 139,
+      "dayList": 156,
+      "junctions": 39,
+      "stops": 89
+    },
+    "chromium-basic-skis-queue": {
+      "metres": 974.05,
+      "boarding": "Take Crozats",
+      "approachKmh": 71.27,
+      "boardingKmh": 5.51
+    },
+    "chromium-basic-skis-sweep": {
+      "runs": 190,
+      "metres": 269945,
+      "sections": 572,
+      "stops": 89,
+      "pistes": 139,
+      "stars": 139,
+      "secrets": 7,
+      "lifts": 76,
+      "spiral": [
+        {
+          "east": 796.82,
+          "north": 1696.04,
+          "seconds": 0
+        },
+        {
+          "east": 809.05,
+          "north": 1691.09,
+          "seconds": 1
+        },
+        {
+          "east": 818.42,
+          "north": 1695.47,
+          "seconds": 2.1
+        },
+        {
+          "east": 815.52,
+          "north": 1705.79,
+          "seconds": 3.6
+        },
+        {
+          "east": 803.43,
+          "north": 1703.31,
+          "seconds": 5.4
+        },
+        {
+          "east": 799.98,
+          "north": 1697.3,
+          "seconds": 6.2
+        },
+        {
+          "east": 789.82,
+          "north": 1667.87,
+          "seconds": 9.1
+        },
+        {
+          "east": 786.2,
+          "north": 1650.7,
+          "seconds": 10.5
+        }
+      ]
+    },
+    "chromium-basic-skis-branches": {
+      "runs": 196,
+      "metres": 277128,
+      "totalSections": 884
+    },
+    "webkit-basic-skis-learn": {
+      "lessons": 7,
+      "stops": 46,
+      "metres": 29305
+    },
+    "chromium-basic-skis-banks": {
+      "landed": 42
+    },
+    "chromium-basic-skis-powder": {
+      "powder": 5000,
+      "portraits": [
+        {
+          "visitor": "santa",
+          "success": false,
+          "count": 2
+        },
+        {
+          "visitor": "disco",
+          "success": true,
+          "count": 1
+        }
+      ]
+    },
+    "chromium-basic-skis-activities": {
+      "gates": 15,
+      "stadium": 1117.76,
+      "bellePlagne": 22,
+      "practiceGates": 104,
+      "hike": 2738,
+      "flights": 4,
+      "dishes": 6
+    },
+    "chromium-hdr-skis-peaks": {
+      "visible": 44,
+      "starts": [
+        "funiplagne",
+        "becoin",
+        "glaciers-2"
+      ],
+      "download": "1280×768"
+    },
+    "chromium-hdr-skis-race": {
+      "result": "17/17 gates · +0s",
+      "score": 51583,
+      "ghostFrames": 517
+    },
+    "chromium-hdr-skis-freestyle": {
+      "result": "5 landed · Best combo 1\nTop trick · Mute grab · 570 pts",
+      "score": 1750,
+      "ghostFrames": 386
+    },
+    "chromium-hdr-skis-freeride": {
+      "result": "105 km/h · Best combo ×0",
+      "score": 36833,
+      "ghostFrames": 370
+    },
+    "chromium-basic-skis-phone": {
+      "portrait": 13,
+      "landscape": 11,
+      "bellePlagne": 22,
+      "weather": "snow",
+      "night": true,
+      "signs": 0,
+      "crossingMetres": 41.79,
+      "returnExit": "montchavin/link-f302a2-3"
+    },
+    "chromium-hdr-skis-village": {
+      "metres": 1465.76,
+      "vertical": 161.33,
+      "lifts": [
+        "bellecote/rm-ourson",
+        "bellecote/rm-belle-plagne"
+      ]
+    },
+    "webkit-basic-skis-phone": {
+      "portrait": 13,
+      "landscape": 11,
+      "bellePlagne": 22,
+      "weather": "sunny",
+      "night": false,
+      "signs": 28,
+      "crossingMetres": 40.61,
+      "returnExit": "montchavin/link-f302a2-3",
+      "download": "786×1704"
+    },
+    "webkit-hdr-skis-village": {
+      "metres": 596.29,
+      "vertical": 110.71,
+      "lifts": [
+        "champagny/rm-eterlou",
+        "champagny/rm-aiglon"
+      ]
+    },
+    "webkit-hdr-skis-lesson": {
+      "metres": 109.19,
+      "seconds": 9.26,
+      "boarding": "Take Indiens"
+    },
+    "chromium-basic-board": {
+      "metres": 38339.34,
+      "vertical": 6972.7,
+      "boardings": 20,
+      "pistes": 37,
+      "photosRestored": 10
+    },
+    "chromium-basic-board-connections": {
+      "metres": 50917.22,
+      "vertical": 9050.47,
+      "boardings": 29,
+      "pistes": 47,
+      "bonusVertical": 10319.38,
+      "bonusMetres": 6542.8
+    },
+    "webkit-basic-board-guide": {
+      "metres": 32797.6,
+      "vertical": 5453.92,
+      "boardings": 16,
+      "pistes": 33,
+      "searches": 4
+    },
+    "chromium-basic-board-day": {
+      "metres": 242922.07,
+      "vertical": 44356.32,
+      "boardings": 188,
+      "pistes": 139,
+      "lifts": 76,
+      "stars": 139,
+      "dayList": 156,
+      "junctions": 39,
+      "stops": 89
+    },
+    "chromium-basic-board-queue": {
+      "metres": 977.55,
+      "boarding": "Take Crozats",
+      "approachKmh": 71.33,
+      "boardingKmh": 5.31
+    },
+    "chromium-basic-board-sweep": {
+      "runs": 190,
+      "metres": 269893,
+      "sections": 570,
+      "stops": 89,
+      "pistes": 139,
+      "stars": 139,
+      "secrets": 7,
+      "lifts": 76,
+      "spiral": [
+        {
+          "east": 797.14,
+          "north": 1696.77,
+          "seconds": 0
+        },
+        {
+          "east": 810.02,
+          "north": 1691.01,
+          "seconds": 1.1
+        },
+        {
+          "east": 818.36,
+          "north": 1695.36,
+          "seconds": 2.1
+        },
+        {
+          "east": 815.66,
+          "north": 1705.72,
+          "seconds": 3.6
+        },
+        {
+          "east": 803.62,
+          "north": 1703.41,
+          "seconds": 5.4
+        },
+        {
+          "east": 800.11,
+          "north": 1697.46,
+          "seconds": 6.2
+        },
+        {
+          "east": 789.6,
+          "north": 1666.77,
+          "seconds": 9.2
+        },
+        {
+          "east": 785.93,
+          "north": 1650.76,
+          "seconds": 10.5
+        }
+      ]
+    },
+    "chromium-basic-board-branches": {
+      "runs": 194,
+      "metres": 274803,
+      "totalSections": 884
+    },
+    "chromium-basic-board-learn": {
+      "lessons": 7,
+      "stops": 46,
+      "metres": 29312
+    },
+    "chromium-basic-board-banks": {
+      "landed": 42
+    },
+    "chromium-basic-board-powder": {
+      "powder": 5000,
+      "portraits": [
+        {
+          "visitor": "santa",
+          "success": false,
+          "count": 2
+        },
+        {
+          "visitor": "disco",
+          "success": true,
+          "count": 1
+        }
+      ]
+    },
+    "webkit-basic-board-activities": {
+      "gates": 15,
+      "stadium": 1115.3,
+      "bellePlagne": 22,
+      "practiceGates": 104,
+      "hike": 2738,
+      "flights": 4,
+      "dishes": 6
+    },
+    "webkit-basic-board-peaks": {
+      "visible": 44,
+      "starts": [
+        "funiplagne",
+        "becoin",
+        "glaciers-2"
+      ],
+      "download": "1280×768"
+    },
+    "webkit-basic-board-race": {
+      "result": "17/17 gates · +0s",
+      "score": 51883,
+      "ghostFrames": 520
+    },
+    "webkit-basic-board-freestyle": {
+      "result": "5 landed · Best combo 1\nTop trick · Grab · 570 pts",
+      "score": 1740,
+      "ghostFrames": 397
+    },
+    "webkit-basic-board-freeride": {
+      "result": "114 km/h · Best combo ×3",
+      "score": 35417,
+      "ghostFrames": 356
+    },
+    "chromium-hdr-board-phone": {
+      "portrait": 13,
+      "landscape": 11,
+      "bellePlagne": 22,
+      "weather": "sunny",
+      "night": false,
+      "signs": 28,
+      "crossingMetres": 41.5,
+      "returnExit": "montchavin/link-f302a2-3",
+      "download": "786×1704"
+    },
+    "chromium-basic-board-village": {
+      "metres": 3221.54,
+      "vertical": 678.06,
+      "lifts": [
+        "montchavin/rm-montchavin",
+        "montchavin/rm-coches"
+      ]
+    },
+    "webkit-hdr-board-phone": {
+      "portrait": 13,
+      "landscape": 11,
+      "bellePlagne": 22,
+      "weather": "sunny",
+      "night": false,
+      "signs": 28,
+      "crossingMetres": 40.81,
+      "returnExit": "montchavin/link-f302a2-3",
+      "download": "786×1704"
+    },
+    "webkit-basic-board-village": {
+      "metres": 1455.4,
+      "vertical": 161.29,
+      "lifts": [
+        "bellecote/rm-ourson",
+        "bellecote/rm-belle-plagne"
+      ]
+    },
+    "chromium-hdr-board-lesson": {
+      "metres": 109.66,
+      "seconds": 9.14,
+      "boarding": "Take Indiens"
+    },
+    "webkit-hdr-board": {
+      "metres": 38336.71,
+      "vertical": 6972.52,
+      "boardings": 20,
+      "pistes": 37,
+      "photosRestored": 10
+    },
+    "chromium-hdr-skis-views": {
+      "views": [
+        {
+          "lift": "glaciers-2",
+          "title": "Live 3000",
+          "range": 31.02
+        },
+        {
+          "lift": "glaciers-2",
+          "title": "Découverte 3000",
+          "range": 49.93
+        },
+        {
+          "lift": "glaciers-2",
+          "title": "Les Creux de la Foudre",
+          "range": 51.89
+        },
+        {
+          "lift": "vanoise-peisey",
+          "title": "Vanoise Express",
+          "range": 29.46
+        },
+        {
+          "lift": "vanoise-express",
+          "title": "Plan Peisey",
+          "range": 24.31
+        },
+        {
+          "lift": "envers",
+          "title": "Plagne Aime 2000",
+          "range": 162.18
+        },
+        {
+          "lift": "telemetro",
+          "title": "Plagne Aime 2000",
+          "range": 17.85
+        },
+        {
+          "lift": "bergerie",
+          "title": "Buffalo Kids",
+          "range": 55.18
+        },
+        {
+          "lift": "arpette",
+          "title": "Plagne Ange",
+          "range": 28.14
+        },
+        {
+          "lift": "funiplagne",
+          "title": "Grande Rochette",
+          "range": 26.43
+        }
+      ]
+    },
+    "chromium-panorama": {
+      "labels": {
+        "1440×900": 15,
+        "1920×1080": 15,
+        "1280×720": 15,
+        "1024×768": 15,
+        "823×614": 14,
+        "760×980": 14
+      },
+      "creditsFiles": 25
+    },
+    "webkit-panorama": {
+      "labels": {
+        "1440×900": 15,
+        "1920×1080": 15,
+        "1280×720": 15,
+        "1024×768": 15,
+        "823×614": 14,
+        "760×980": 14
+      },
+      "creditsFiles": 25
+    },
+    "chromium-basic-skis-inventory": {
+      "starts": 76,
+      "lifts": 76,
+      "pistes": 156
+    },
+    "party": {
+      "partner": "Golf",
+      "apart": [
+        "2.2 km",
+        "2.2 km"
+      ],
+      "back": [
+        "9 m",
+        "9 m"
+      ]
+    },
+    "loopback": {
+      "partner": "Golf",
+      "apart": [
+        "2.2 km",
+        "2.2 km"
+      ],
+      "back": [
+        "10 m",
+        "10 m"
+      ]
+    },
+    "chromium-full-passport": {
+      "sources": [
+        "chromium-hdr-skis",
+        "chromium-basic-skis-activities",
+        "chromium-basic-skis-banks",
+        "chromium-basic-board-sweep",
+        "chromium-basic-skis-powder",
+        "chromium-basic-board-powder"
+      ],
+      "collection": [
+        "first",
+        "portrait",
+        "lunch",
+        "tour",
+        "sprint",
+        "rides",
+        "powder",
+        "mio-summit",
+        "bumps",
+        "vertical",
+        "cretier",
+        "belle-slalom",
+        "blacks",
+        "pistes",
+        "lifts",
+        "postcards",
+        "santa",
+        "yeti",
+        "disco",
+        "rex",
+        "friends",
+        "snap",
+        "centre",
+        "bellecote",
+        "aime",
+        "live",
+        "champagny",
+        "montchavin",
+        "montalbert",
+        "hideouts",
+        "air",
+        "quarter",
+        "constellation",
+        "villages",
+        "valleys",
+        "cirque",
+        "gallery",
+        "frames",
+        "crossing"
+      ],
+      "photos": 16
+    }
+  }
+}

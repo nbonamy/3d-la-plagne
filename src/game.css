@@ -1,0 +1,17 @@
+/* The hand-lettered six lines have their own spacing on the slate. */
+#lunch #ardoise button { left: 10%; width: 80%; height: 7.5% }
+#lunch #ardoise button:nth-child(1) { top: 29% !important }
+#lunch #ardoise button:nth-child(2) { top: 36.5% !important }
+#lunch #ardoise button:nth-child(3) { top: 44% !important }
+#lunch #ardoise button:nth-child(4) { top: 51.5% !important }
+#lunch #ardoise button:nth-child(5) { top: 59% !important }
+#lunch #ardoise button:nth-child(6) { top: 66.5% !important }
+
+#domain #villages span {
+  font-size: clamp(13px, 1.28vw, 25px);
+  letter-spacing: .012em;
+  line-height: 1;
+  -webkit-text-stroke: 3px #0b213de6;
+  text-shadow: 0 1px 5px #05152a;
+}
+#domain.overview #villages span { font-size: clamp(11px, 2.85vw, 14px) }

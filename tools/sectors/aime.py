@@ -1,0 +1,50 @@
+"""Bécoin, Aime 2000, Plagne 1800 and the north face down to La Roche."""
+services = {
+    11205: ('aime-la-plagne', 'Aime La Plagne', 'a23ad1'),
+    11206: ('becoin', 'Bécoin', 'aa4528'),
+    11207: ('cretes', 'Crêtes', '3e3963'),
+    11208: ('dromadaire', 'Dromadaire', 'dromadaire'),
+    11210: ('golf', 'Golf', '385add'),
+    11211: ('plagne-1800', 'Plagne 1800', 'b38a03'),
+    11212: ('praconduit', 'Praconduit', 'fe52d1'),
+    11214: ('stade', 'Stade', '1eaaae'),
+    11215: ('telemetro', 'Télémétro', '443aec'),
+}
+trails = {
+    11182: ('André Martzolf', '12526b'),
+    11183: ('Coqs', '38c44e'),
+    11185: ('Crête Côte', 'c38f23:4:31 25c63e'),
+    11186: ('École Aime 2000', 'c7c793 7bb3b3:1:6 b8f996:0:3 ec7828:3:10'),
+    11184: ('Edmond Blanchoz', 'db35f3:0:37'),
+    12079: ('Edmond Blanchoz Bas', 'db35f3:37:72'),
+    11187: ('Émile Allais', '70b81d 31d4f1 c38d7e 1aa22b 77ae11'),
+    12107: ('Étroits', 'addfaa 87ea32'),
+    12108: ('Gavotte', '580957:1:18 077db2 e7266e'),
+    11190: ('Golf', 'a6fde3:3:10 5fdfac 3cd034 503af1'),
+    12109: ('Grande Pente', '200e87 be0d3f'),
+    11192: ('Halles', '2cd92b'),
+    11193: ('Java', '47718d:2:14'),
+    11194: ('Jean Marie', '9eea1b:0:13'),
+    11197: ('Les Mines', '9650a8'),
+    11195: ('Loup Garou', '74312a:0:51 garou 74312a:52:55'),
+    11196: ('Lovatière', 'd1ff30'),
+    11198: ('Mont St Sauveur', 'f8c577 12d46d 7edb88:0:7'),
+    11580: ('Morbleu', 'd95fb9'),
+    12110: ('Palsembleu', 'd19b8a'),
+    11200: ('Pavane', '7b77a0 3f701f:3:23'),
+    11201: ('Praconduit', '30b211:1:4'),
+    11202: ('Réservoir', '807d24'),
+    11203: ('Samba', '798e1f'),
+    11204: ('Sapins', '420d41:1:8'),
+    11680: ('Slalom Yuge', '93c97f:1:7', 'blue'),
+    71746: ('Stade Dromadaire', 'dromasl', 'blue'),
+    12068: ('Stade Jean-Luc Crétier', '3d0dfa', 'red'),
+}
+links = ('2d8789:1:3 1546b9 43c817 55be95:1:2 bada74:1:6 05c191:1:4 f41cf7:0:4 '
+         '0c27c4:1:3 75f9cb 411c39')
+extra = {
+    'garou': ('Split the 112 m Loup Garou segment at the Praconduit queue, 7 m from its axis.',
+              ['74312a:51', '30b211:4', '74312a:52']),
+    'dromasl': ('Seasonal slalom lane alongside the Dromadaire tow, skier’s left of Slalom Yuge.',
+                ['93c97f:1', (-2752, 868), (-2744, 941), (-2691, 1000), (-2626, 1051), '93c97f:5']),
+}

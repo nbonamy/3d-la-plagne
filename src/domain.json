@@ -1,0 +1,1928 @@
+{
+  "sectors": {
+    "centre": "Plagne Centre",
+    "bellecote": "Plagne Bellecôte",
+    "aime": "Plagne Aime 2000",
+    "live": "Live 3000",
+    "champagny": "Champagny-en-Vanoise",
+    "montchavin": "Montchavin – Les Coches",
+    "montalbert": "Plagne Montalbert"
+  },
+  "counts": {
+    "pistes": 139,
+    "blacks": 19,
+    "lifts": 76
+  },
+  "starts": [
+    {
+      "id": "aollets",
+      "name": "Aollets",
+      "resort": "Plagne Villages",
+      "lift": "centre/rm-aollets",
+      "type": "platter",
+      "departure": "centre/link-9c305c-2",
+      "altitude": 2280,
+      "at": [
+        5679,
+        3684
+      ],
+      "piste": "Mira Bas"
+    },
+    {
+      "id": "bergerie",
+      "name": "Bergerie",
+      "resort": "Plagne Soleil",
+      "lift": "centre/rm-bergerie",
+      "type": "chair_lift",
+      "departure": "centre/link-3820d7-6",
+      "altitude": 2179,
+      "at": [
+        5553,
+        4290
+      ],
+      "piste": "Écartée"
+    },
+    {
+      "id": "biquet",
+      "name": "Biquet",
+      "resort": "Plagne Villages",
+      "lift": "centre/rm-biquet",
+      "type": "platter",
+      "departure": "centre/biquet-fc1a26-1",
+      "altitude": 2055,
+      "at": [
+        6348,
+        4642
+      ],
+      "piste": "Biquet"
+    },
+    {
+      "id": "boulevard",
+      "name": "Boulevard",
+      "resort": "Plagne Centre",
+      "lift": "centre/rm-boulevard",
+      "type": "chair_lift",
+      "departure": "centre/boulevard-18960e-2",
+      "altitude": 2005,
+      "at": [
+        6644,
+        4506
+      ],
+      "piste": "Boulevard"
+    },
+    {
+      "id": "chevrette",
+      "name": "Chevrette",
+      "resort": "Plagne Villages",
+      "lift": "centre/rm-chevrette",
+      "type": "platter",
+      "departure": "centre/chevrette-8c1542-0",
+      "altitude": 2113,
+      "at": [
+        6129,
+        4493
+      ],
+      "piste": "Chevrette"
+    },
+    {
+      "id": "colorado",
+      "name": "Colorado",
+      "resort": "Plagne Centre",
+      "lift": "centre/rm-colorado",
+      "type": "chair_lift",
+      "departure": "centre/puy-du-fou-112c62-1",
+      "altitude": 2295,
+      "at": [
+        6452,
+        3421
+      ],
+      "piste": "Puy du Fou"
+    },
+    {
+      "id": "dou-du-praz",
+      "name": "Dou du Praz",
+      "resort": "Plagne Soleil",
+      "lift": "centre/rm-dou-du-praz",
+      "type": "platter",
+      "departure": "centre/dou-du-praz-ba3a2f-0",
+      "altitude": 2139,
+      "at": [
+        5685,
+        4867
+      ],
+      "piste": "Dou du Praz"
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "resort": "Plagne Centre",
+      "lift": "centre/rm-france",
+      "type": "platter",
+      "departure": "centre/link-edb150-1",
+      "altitude": 1994,
+      "at": [
+        6655,
+        4562
+      ],
+      "piste": "Plagne Centre"
+    },
+    {
+      "id": "funiplagne",
+      "name": "Funiplagne Grande Rochette",
+      "resort": "Plagne Centre",
+      "lift": "centre/rm-funiplagne",
+      "type": "gondola",
+      "departure": "centre/mira-b677e3-0",
+      "altitude": 2497,
+      "at": [
+        6083,
+        3178
+      ],
+      "piste": "Mira"
+    },
+    {
+      "id": "indiens",
+      "name": "Indiens",
+      "resort": "Plagne Centre",
+      "lift": "centre/rm-indiens",
+      "type": "magic_carpet",
+      "departure": "centre/indiens-indian-0",
+      "altitude": 1999,
+      "at": [
+        6755,
+        4512
+      ],
+      "piste": "Indiens"
+    },
+    {
+      "id": "lovatiere",
+      "name": "Lovatière",
+      "resort": "Plagne Centre",
+      "lift": "centre/rm-lovatiere",
+      "type": "chair_lift",
+      "departure": "centre/link-rochette-0",
+      "altitude": 2474,
+      "at": [
+        6689,
+        2891
+      ],
+      "piste": "Verdons"
+    },
+    {
+      "id": "melezes",
+      "name": "Mélèzes",
+      "resort": "Plagne 1800",
+      "lift": "centre/rm-melezes",
+      "type": "chair_lift",
+      "departure": "centre/boulevard-a3c7d0-9",
+      "altitude": 1952,
+      "at": [
+        6534,
+        4978
+      ],
+      "piste": "Boulevard"
+    },
+    {
+      "id": "solu",
+      "name": "Solu",
+      "resort": "Plagne Soleil",
+      "lift": "centre/rm-solu",
+      "type": "rope_tow",
+      "departure": "centre/ecartee-3d107f-9",
+      "altitude": 2062,
+      "at": [
+        6024,
+        4765
+      ],
+      "piste": "Écartée"
+    },
+    {
+      "id": "telebus",
+      "name": "Télébus",
+      "resort": "Plagne Villages",
+      "lift": "centre/rm-telebus",
+      "type": "gondola",
+      "departure": "centre/link-villages-upper-1",
+      "altitude": 2055,
+      "at": [
+        6293,
+        4702
+      ],
+      "piste": "Plagne Villages"
+    },
+    {
+      "id": "ange",
+      "name": "Ange",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-ange",
+      "type": "magic_carpet",
+      "departure": "bellecote/arpette-7dabf9-2",
+      "altitude": 2342,
+      "at": [
+        4069,
+        6257
+      ],
+      "piste": "Arpette"
+    },
+    {
+      "id": "arpette",
+      "name": "Arpette",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-arpette",
+      "type": "chair_lift",
+      "departure": "bellecote/arpette-7dabf9-0",
+      "altitude": 2343,
+      "at": [
+        4079,
+        6274
+      ],
+      "piste": "Arpette"
+    },
+    {
+      "id": "tapis-belle-plagne",
+      "name": "Tapis Belle Plagne",
+      "resort": "Belle Plagne",
+      "lift": "bellecote/rm-tapis-belle-plagne",
+      "type": "magic_carpet",
+      "departure": "bellecote/belle-plagne-debutant-3faa83-1",
+      "altitude": 2084,
+      "at": [
+        4530,
+        4683
+      ],
+      "piste": "Belle Plagne Débutant"
+    },
+    {
+      "id": "belle-plagne",
+      "name": "Belle Plagne",
+      "resort": "Belle Plagne",
+      "lift": "bellecote/rm-belle-plagne",
+      "type": "gondola",
+      "departure": "bellecote/link-bell-terrace-2",
+      "altitude": 2073,
+      "at": [
+        4553,
+        4996
+      ],
+      "piste": "Belle Plagne"
+    },
+    {
+      "id": "blanchets",
+      "name": "Blanchets",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-blanchets",
+      "type": "chair_lift",
+      "departure": "bellecote/blanchets-0731e7-7",
+      "altitude": 2364,
+      "at": [
+        4250,
+        3497
+      ],
+      "piste": "Blanchets"
+    },
+    {
+      "id": "carella",
+      "name": "Carella",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-carella",
+      "type": "chair_lift",
+      "departure": "bellecote/link-carella-0",
+      "altitude": 2716,
+      "at": [
+        2556,
+        3629
+      ],
+      "piste": "Roche de Mio"
+    },
+    {
+      "id": "col-de-forcle",
+      "name": "Col de Forcle",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-col-de-forcle",
+      "type": "platter",
+      "departure": "bellecote/ours-d19bf1-7",
+      "altitude": 2257,
+      "at": [
+        4833,
+        3902
+      ],
+      "piste": "Ours"
+    },
+    {
+      "id": "colosses",
+      "name": "Colosses",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-colosses",
+      "type": "chair_lift",
+      "departure": "bellecote/link-colosses-0",
+      "altitude": 2249,
+      "at": [
+        5492,
+        3926
+      ],
+      "piste": "Arolles"
+    },
+    {
+      "id": "inversens",
+      "name": "Inversens",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-inversens",
+      "type": "chair_lift",
+      "departure": "bellecote/link-91636f-3",
+      "altitude": 2711,
+      "at": [
+        2582,
+        3672
+      ],
+      "piste": "Levasset Haut"
+    },
+    {
+      "id": "ourson",
+      "name": "Ourson",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-ourson",
+      "type": "magic_carpet",
+      "departure": "bellecote/ourson-a2fd12-12",
+      "altitude": 1939,
+      "at": [
+        5233,
+        5519
+      ],
+      "piste": "Ourson"
+    },
+    {
+      "id": "plateau-de-carella",
+      "name": "Plateau de Carella",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-plateau-de-carella",
+      "type": "rope_tow",
+      "departure": "bellecote/levasset-haut-01ae69-55",
+      "altitude": 2405,
+      "at": [
+        3847,
+        3276
+      ],
+      "piste": "Levasset Haut"
+    },
+    {
+      "id": "quillis",
+      "name": "Quillis",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-quillis",
+      "type": "chair_lift",
+      "departure": "bellecote/blanchets-0731e7-0",
+      "altitude": 2365,
+      "at": [
+        4214,
+        3462
+      ],
+      "piste": "Blanchets"
+    },
+    {
+      "id": "roche-de-mio-1",
+      "name": "Roche de Mio 1",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-roche-de-mio-1",
+      "type": "gondola",
+      "departure": "bellecote/ours-d19bf1-1",
+      "altitude": 2272,
+      "at": [
+        4877,
+        3703
+      ],
+      "piste": "Ours"
+    },
+    {
+      "id": "roche-de-mio-2",
+      "name": "Roche de Mio 2",
+      "resort": "Plagne Bellecôte",
+      "lift": "bellecote/rm-roche-de-mio-2",
+      "type": "gondola",
+      "departure": "bellecote/link-mio-hub-0",
+      "altitude": 2712,
+      "at": [
+        2576,
+        3665
+      ],
+      "piste": "Roche de Mio"
+    },
+    {
+      "id": "tyrolien",
+      "name": "Tyrolien",
+      "resort": "Belle Plagne",
+      "lift": "bellecote/rm-tyrolien",
+      "type": "platter",
+      "departure": "bellecote/lognan-d1ca28-18",
+      "altitude": 2120,
+      "at": [
+        4394,
+        5024
+      ],
+      "piste": "Lognan"
+    },
+    {
+      "id": "aime-la-plagne",
+      "name": "Aime La Plagne",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-aime-la-plagne",
+      "type": "platter",
+      "departure": "aime/link-aime-ecole-0",
+      "altitude": 2106,
+      "at": [
+        7386,
+        4597
+      ],
+      "piste": "École Aime 2000"
+    },
+    {
+      "id": "becoin",
+      "name": "Bécoin",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-becoin",
+      "type": "chair_lift",
+      "departure": "aime/pavane-7b77a0-0",
+      "altitude": 2338,
+      "at": [
+        7744,
+        3983
+      ],
+      "piste": "Pavane"
+    },
+    {
+      "id": "cretes",
+      "name": "Crêtes",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-cretes",
+      "type": "platter",
+      "departure": "aime/gavotte-580957-1",
+      "altitude": 2400,
+      "at": [
+        7722,
+        3691
+      ],
+      "piste": "Gavotte"
+    },
+    {
+      "id": "dromadaire",
+      "name": "Dromadaire",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-dromadaire",
+      "type": "platter",
+      "departure": "aime/sapins-420d41-1",
+      "altitude": 2100,
+      "at": [
+        7674,
+        5036
+      ],
+      "piste": "Sapins"
+    },
+    {
+      "id": "golf",
+      "name": "Golf",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-golf",
+      "type": "chair_lift",
+      "departure": "aime/golf-a6fde3-3",
+      "altitude": 2119,
+      "at": [
+        7687,
+        4923
+      ],
+      "piste": "Golf"
+    },
+    {
+      "id": "plagne-1800",
+      "name": "Plagne 1800",
+      "resort": "Plagne 1800",
+      "lift": "aime/rm-plagne-1800",
+      "type": "chair_lift",
+      "departure": "aime/link-front-0",
+      "altitude": 2017,
+      "at": [
+        7423,
+        5275
+      ],
+      "piste": "Crête Côte"
+    },
+    {
+      "id": "praconduit",
+      "name": "Praconduit",
+      "resort": "Plagne 1800",
+      "lift": "aime/rm-praconduit",
+      "type": "platter",
+      "departure": "aime/praconduit-30b211-1",
+      "altitude": 1845,
+      "at": [
+        6931,
+        5200
+      ],
+      "piste": "Praconduit"
+    },
+    {
+      "id": "stade",
+      "name": "Stade",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-stade",
+      "type": "platter",
+      "departure": "aime/ecole-aime-2000-ec7828-3",
+      "altitude": 2119,
+      "at": [
+        7579,
+        4824
+      ],
+      "piste": "École Aime 2000"
+    },
+    {
+      "id": "telemetro",
+      "name": "Télémétro",
+      "resort": "Plagne Aime 2000",
+      "lift": "aime/rm-telemetro",
+      "type": "cable_car",
+      "departure": "aime/link-telemetro-upper-2",
+      "altitude": 2101,
+      "at": [
+        7584,
+        4977
+      ],
+      "piste": "Golf"
+    },
+    {
+      "id": "chalet-de-bellecote",
+      "name": "Chalet de Bellecôte",
+      "resort": "Live 3000",
+      "lift": "live/rm-chalet-de-bellecote",
+      "type": "chair_lift",
+      "departure": "live/frete-c27809-1",
+      "altitude": 2568,
+      "at": [
+        1713,
+        3796
+      ],
+      "piste": "Frête"
+    },
+    {
+      "id": "glaciers-1",
+      "name": "Glaciers 1",
+      "resort": "Live 3000",
+      "lift": "live/rm-glaciers-1",
+      "type": "gondola",
+      "departure": "live/frete-c27809-10",
+      "altitude": 2509,
+      "at": [
+        1773,
+        3596
+      ],
+      "piste": "Frête"
+    },
+    {
+      "id": "glaciers-2",
+      "name": "Glaciers 2",
+      "resort": "Live 3000",
+      "lift": "live/rm-glaciers-2",
+      "type": "gondola",
+      "departure": "live/combe-81729a-1",
+      "altitude": 3054,
+      "at": [
+        753,
+        4052
+      ],
+      "piste": "Combe"
+    },
+    {
+      "id": "aiglon",
+      "name": "Aiglon",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-aiglon",
+      "type": "platter",
+      "departure": "champagny/bergerie-be87b5-1",
+      "altitude": 1993,
+      "at": [
+        4895,
+        2037
+      ],
+      "piste": "Bergerie"
+    },
+    {
+      "id": "borseliers-3",
+      "name": "Borseliers III",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-borseliers-3",
+      "type": "platter",
+      "departure": "champagny/link-bdfb33-2",
+      "altitude": 2101,
+      "at": [
+        4628,
+        2163
+      ],
+      "piste": "Rossa"
+    },
+    {
+      "id": "borseliers",
+      "name": "Borseliers",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-borseliers",
+      "type": "chair_lift",
+      "departure": "champagny/borseliers-11f8fd-4",
+      "altitude": 2103,
+      "at": [
+        4668,
+        2179
+      ],
+      "piste": "Borseliers"
+    },
+    {
+      "id": "champagny",
+      "name": "Champagny",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-champagny",
+      "type": "gondola",
+      "departure": "champagny/bouquetins-36947f-0",
+      "altitude": 1965,
+      "at": [
+        5084,
+        2012
+      ],
+      "piste": "Bouquetins"
+    },
+    {
+      "id": "eterlou",
+      "name": "Éterlou",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-eterlou",
+      "type": "platter",
+      "departure": "champagny/eterlou-5809a6-1",
+      "altitude": 2057,
+      "at": [
+        4585,
+        2044
+      ],
+      "piste": "Éterlou"
+    },
+    {
+      "id": "rossa",
+      "name": "Rossa",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-rossa",
+      "type": "chair_lift",
+      "departure": "champagny/crepines-a233da-0",
+      "altitude": 2376,
+      "at": [
+        4043,
+        2901
+      ],
+      "piste": "Crépines"
+    },
+    {
+      "id": "verdons-sud",
+      "name": "Verdons Sud",
+      "resort": "Champagny-en-Vanoise",
+      "lift": "champagny/rm-verdons-sud",
+      "type": "chair_lift",
+      "departure": "champagny/link-962f1e-2",
+      "altitude": 2477,
+      "at": [
+        6627,
+        2904
+      ],
+      "piste": "Les Verdons"
+    },
+    {
+      "id": "bauches",
+      "name": "Bauches",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-bauches",
+      "type": "chair_lift",
+      "departure": "montchavin/link-1f2287-6",
+      "altitude": 2079,
+      "at": [
+        3220,
+        6571
+      ],
+      "piste": "Bauches"
+    },
+    {
+      "id": "bijolin",
+      "name": "Bijolin",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-bijolin",
+      "type": "chair_lift",
+      "departure": "montchavin/mont-blanc-d5932f-10",
+      "altitude": 2282,
+      "at": [
+        3685,
+        6786
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "coches",
+      "name": "Coches",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-coches",
+      "type": "gondola",
+      "departure": "montchavin/link-18a083-4",
+      "altitude": 1439,
+      "at": [
+        3320,
+        8675
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "crozats",
+      "name": "Crozats",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-crozats",
+      "type": "chair_lift",
+      "departure": "montchavin/barrieres-965127-0",
+      "altitude": 2372,
+      "at": [
+        3869,
+        5813
+      ],
+      "piste": "Barrières"
+    },
+    {
+      "id": "dos-rond",
+      "name": "Dos Rond",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-dos-rond",
+      "type": "chair_lift",
+      "departure": "montchavin/mont-blanc-d5932f-1",
+      "altitude": 2335,
+      "at": [
+        3843,
+        6705
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "ecureuils",
+      "name": "Écureuils",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-ecureuils",
+      "type": "platter",
+      "departure": "montchavin/plan-bois-d921c7-0",
+      "altitude": 1895,
+      "at": [
+        3975,
+        7612
+      ],
+      "piste": "Plan Bois"
+    },
+    {
+      "id": "lac-noir",
+      "name": "Lac Noir",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-lac-noir",
+      "type": "gondola",
+      "departure": "montchavin/bijolin-36ae5a-2",
+      "altitude": 1876,
+      "at": [
+        3807,
+        7730
+      ],
+      "piste": "Bijolin"
+    },
+    {
+      "id": "montchavin",
+      "name": "Montchavin",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-montchavin",
+      "type": "chair_lift",
+      "departure": "montchavin/montchavin-a10339-0",
+      "altitude": 1663,
+      "at": [
+        3303,
+        8231
+      ],
+      "piste": "Montchavin"
+    },
+    {
+      "id": "patinoire",
+      "name": "Patinoire",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-patinoire",
+      "type": "rope_tow",
+      "departure": "montchavin/link-33357b-1",
+      "altitude": 1449,
+      "at": [
+        3229,
+        8633
+      ],
+      "piste": "Les Coches"
+    },
+    {
+      "id": "petit-sauget",
+      "name": "Petit Sauget",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-petit-sauget",
+      "type": "platter",
+      "departure": "montchavin/mont-blanc-7dab27-96",
+      "altitude": 1511,
+      "at": [
+        3214,
+        8486
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "petits-loups",
+      "name": "Petits Loups",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-petits-loups",
+      "type": "magic_carpet",
+      "departure": "montchavin/link-a96664-2",
+      "altitude": 1878,
+      "at": [
+        3895,
+        7703
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "pierres-blanches",
+      "name": "Pierres Blanches",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-pierres-blanches",
+      "type": "chair_lift",
+      "departure": "montchavin/link-pierre-0",
+      "altitude": 2121,
+      "at": [
+        3197,
+        7343
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "plan-bois",
+      "name": "Plan Bois",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-plan-bois",
+      "type": "chair_lift",
+      "departure": "montchavin/mont-blanc-7dab27-30",
+      "altitude": 1876,
+      "at": [
+        3829,
+        7724
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "plan-leschaux",
+      "name": "Plan Leschaux",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-plan-leschaux",
+      "type": "platter",
+      "departure": "montchavin/link-cross-in-0",
+      "altitude": 2286,
+      "at": [
+        3669,
+        6756
+      ],
+      "piste": "Boarder Cross Riders Nation"
+    },
+    {
+      "id": "replat",
+      "name": "Replat",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-replat",
+      "type": "rope_tow",
+      "departure": "montchavin/replat-faf259-30",
+      "altitude": 2286,
+      "at": [
+        3711,
+        6722
+      ],
+      "piste": "Replat"
+    },
+    {
+      "id": "salla",
+      "name": "Salla",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-salla",
+      "type": "chair_lift",
+      "departure": "montchavin/link-salla-exit-0",
+      "altitude": 2343,
+      "at": [
+        4107,
+        6285
+      ],
+      "piste": "Arpette"
+    },
+    {
+      "id": "sucette",
+      "name": "Sucette de Montchavin",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-sucette",
+      "type": "rope_tow",
+      "departure": "montchavin/link-966e09-1",
+      "altitude": 1205,
+      "at": [
+        3090,
+        9021
+      ],
+      "piste": "Montchavin"
+    },
+    {
+      "id": "telebuffette",
+      "name": "Télébuffette",
+      "resort": "Montchavin – Les Coches",
+      "lift": "montchavin/rm-telebuffette",
+      "type": "gondola",
+      "departure": "montchavin/link-buffette-top-0",
+      "altitude": 1437,
+      "at": [
+        3379,
+        8665
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "vanoise-express",
+      "name": "Vanoise Express · Montchavin",
+      "resort": "Plan Peisey",
+      "lift": "montchavin/rm-vanoise-express",
+      "type": "cable_car",
+      "departure": "montchavin/link-peisey-0",
+      "altitude": 1601,
+      "at": [
+        1544,
+        8632
+      ],
+      "piste": "Plan Peisey"
+    },
+    {
+      "id": "vanoise-peisey",
+      "name": "Vanoise Express · Peisey",
+      "resort": "Les Coches",
+      "lift": "montchavin/rm-vanoise-peisey",
+      "type": "cable_car",
+      "departure": "montchavin/link-f302a2-3",
+      "altitude": 1548,
+      "at": [
+        2868,
+        8471
+      ],
+      "piste": "Mont Blanc"
+    },
+    {
+      "id": "adrets",
+      "name": "Adrets",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-adrets",
+      "type": "chair_lift",
+      "departure": "montalbert/link-0308e7-1",
+      "altitude": 1975,
+      "at": [
+        8455,
+        5484
+      ],
+      "piste": "Adrets"
+    },
+    {
+      "id": "envers",
+      "name": "Envers",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-envers",
+      "type": "chair_lift",
+      "departure": "aime/pavane-7b77a0-29",
+      "altitude": 2124,
+      "at": [
+        7671,
+        4863
+      ],
+      "piste": "Pavane"
+    },
+    {
+      "id": "gentil",
+      "name": "Gentil",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-gentil",
+      "type": "platter",
+      "departure": "montalbert/gentil-5a9e04-1",
+      "altitude": 1608,
+      "at": [
+        9297,
+        6324
+      ],
+      "piste": "Gentil"
+    },
+    {
+      "id": "grangette",
+      "name": "Grangette",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-grangette",
+      "type": "platter",
+      "departure": "montalbert/pralioud-fee48c-128",
+      "altitude": 1610,
+      "at": [
+        9203,
+        6431
+      ],
+      "piste": "Pralioud"
+    },
+    {
+      "id": "grenouilles",
+      "name": "Grenouilles",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-grenouilles",
+      "type": "platter",
+      "departure": "montalbert/prajourdan-ab0774-9",
+      "altitude": 1967,
+      "at": [
+        8392,
+        5521
+      ],
+      "piste": "Prajourdan"
+    },
+    {
+      "id": "montalbert",
+      "name": "Montalbert",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-montalbert",
+      "type": "gondola",
+      "departure": "montalbert/link-6b156d-1",
+      "altitude": 1975,
+      "at": [
+        8496,
+        5454
+      ],
+      "piste": "Le Fornelet"
+    },
+    {
+      "id": "tk-montalbert",
+      "name": "Téléski Montalbert",
+      "resort": "Plagne Montalbert",
+      "lift": "montalbert/rm-tk-montalbert",
+      "type": "platter",
+      "departure": "montalbert/ecole-montalbert-c697e2-1",
+      "altitude": 1409,
+      "at": [
+        9124,
+        6983
+      ],
+      "piste": "École Montalbert"
+    },
+    {
+      "id": "roche",
+      "name": "Roche",
+      "resort": "La Roche",
+      "lift": "montalbert/rm-roche",
+      "type": "chair_lift",
+      "departure": "aime/golf-5fdfac-0",
+      "altitude": 2119,
+      "at": [
+        7676,
+        4955
+      ],
+      "piste": "Golf"
+    }
+  ],
+  "installations": {
+    "fixed": {
+      "Boulevard": 4,
+      "Mélèzes": 4,
+      "Quillis": 6,
+      "Golf": 4,
+      "Plagne 1800": 4,
+      "Chalet de Bellecôte": 4,
+      "Bauches": 4,
+      "Dos Rond": 4,
+      "Salla": 6,
+      "Adrets": 4
+    },
+    "detachable": {
+      "Bergerie": 6,
+      "Colorado": 6,
+      "Lovatière": 6,
+      "Arpette": 8,
+      "Blanchets": 6,
+      "Carella": 6,
+      "Colosses": 8,
+      "Inversens": 6,
+      "Bécoin": 6,
+      "Borseliers": 6,
+      "Rossa": 6,
+      "Verdons Sud": 6,
+      "Bijolin": 6,
+      "Crozats": 6,
+      "Montchavin": 4,
+      "Pierres Blanches": 6,
+      "Plan Bois": 6,
+      "Envers": 6,
+      "Roche": 6
+    },
+    "cabins": {
+      "Funiplagne Grande Rochette": "red",
+      "Télébus": "white",
+      "Belle Plagne": "egg",
+      "Roche de Mio 1": "graphite",
+      "Roche de Mio 2": "graphite",
+      "Télémétro": "red",
+      "Glaciers 1": "graphite",
+      "Glaciers 2": "graphite",
+      "Champagny": "red",
+      "Coches": "egg",
+      "Lac Noir": "blue",
+      "Télébuffette": "white",
+      "Vanoise Express · Montchavin": "white",
+      "Vanoise Express · Peisey": "white",
+      "Montalbert": "red"
+    },
+    "custom": [
+      "montchavin/rm-vanoise-express",
+      "montchavin/rm-vanoise-peisey"
+    ],
+    "singleTrams": [
+      "montchavin/rm-vanoise-express",
+      "montchavin/rm-vanoise-peisey"
+    ]
+  },
+  "hints": {
+    "centre/banzai-c9e6e3-0": [
+      "Banzaï",
+      2416
+    ],
+    "centre/biquet-fc1a26-1": [
+      "Biquet",
+      2052
+    ],
+    "centre/boulevard-18960e-10": [
+      "Boulevard",
+      1962
+    ],
+    "centre/bridge-f230a3-4": [
+      "Bridge",
+      2092
+    ],
+    "centre/capella-988d6e-0": [
+      "Capella",
+      2233
+    ],
+    "centre/carina-9d74ce-10": [
+      "Carina",
+      2315
+    ],
+    "centre/chevrette-8c1542-1": [
+      "Chevrette",
+      2101
+    ],
+    "centre/dou-du-praz-ba3a2f-3": [
+      "Dou du Praz",
+      2050
+    ],
+    "centre/ecartee-3d107f-2": [
+      "Écartée",
+      2121
+    ],
+    "centre/frisbee-da2b34-0": [
+      "Frisbee",
+      2327
+    ],
+    "centre/indiens-indian-0": [
+      "Indiens",
+      1992
+    ],
+    "centre/les-croes-77aded-3": [
+      "Les Croes",
+      2077
+    ],
+    "centre/marie-chantal-f4ed3a-7": [
+      "Marie Chantal",
+      2060
+    ],
+    "centre/mira-b677e3-1": [
+      "Mira",
+      2475
+    ],
+    "centre/mira-bas-b677e3-42": [
+      "Mira Bas",
+      2115
+    ],
+    "centre/petite-rochette-850061-0": [
+      "Petite Rochette",
+      2311
+    ],
+    "centre/puy-du-fou-112c62-16": [
+      "Puy du Fou",
+      2051
+    ],
+    "centre/ramy-ba6c35-3": [
+      "Ramy",
+      2236
+    ],
+    "centre/rochette-9edf5d-0": [
+      "Rochette",
+      2262
+    ],
+    "centre/soleil-30d5bd-0": [
+      "Soleil",
+      2081
+    ],
+    "centre/trieuse-haut-317097-1": [
+      "Trieuse Haut",
+      2149
+    ],
+    "centre/vega-abc41c-0": [
+      "Vega",
+      2087
+    ],
+    "centre/verdons-bd3228-7": [
+      "Verdons",
+      2400
+    ],
+    "bellecote/arolles-e1c32b-33": [
+      "Arolles",
+      2130
+    ],
+    "bellecote/arpette-7dabf9-10": [
+      "Arpette",
+      2247
+    ],
+    "bellecote/belle-plagne-fd7fcc-31": [
+      "Belle Plagne",
+      1992
+    ],
+    "bellecote/belle-plagne-debutant-71ca08-0": [
+      "Belle Plagne Débutant",
+      2079
+    ],
+    "bellecote/blanchets-0731e7-21": [
+      "Blanchets",
+      2271
+    ],
+    "bellecote/bretelle-trieuse-599606-0": [
+      "Bretelle Trieuse",
+      2101
+    ],
+    "bellecote/dunes-bd77fc-0": [
+      "Dunes",
+      2279
+    ],
+    "bellecote/inversens-6a2cce-0": [
+      "Inversens",
+      2461
+    ],
+    "bellecote/laines-7cd548-0": [
+      "Lainés",
+      2233
+    ],
+    "bellecote/leitchoums-05c432-0": [
+      "Leitchoums",
+      2182
+    ],
+    "bellecote/levasset-haut-01ae69-34": [
+      "Levasset Haut",
+      2424
+    ],
+    "bellecote/lognan-d1ca28-0": [
+      "Lognan",
+      2235
+    ],
+    "bellecote/mio-7c9d68-1": [
+      "Mio",
+      2538
+    ],
+    "bellecote/ours-5673d0-0": [
+      "Ours",
+      2165
+    ],
+    "bellecote/ourson-a2fd12-0": [
+      "Ourson",
+      1960
+    ],
+    "bellecote/pentue-89353d-0": [
+      "Pentue",
+      2601
+    ],
+    "bellecote/quillis-311f23-0": [
+      "Quillis",
+      2345
+    ],
+    "bellecote/rhodos-5ea856-0": [
+      "Rhodos",
+      2091
+    ],
+    "bellecote/roc-du-diable-1cb333-0": [
+      "Roc du Diable",
+      2298
+    ],
+    "bellecote/sources-71a90b-0": [
+      "Sources",
+      2450
+    ],
+    "bellecote/trieuse-bas-258391-0": [
+      "Trieuse Bas",
+      1947
+    ],
+    "bellecote/tunnel-4652ab-1": [
+      "Tunnel",
+      2476
+    ],
+    "aime/andre-martzolf-12526b-0": [
+      "André Martzolf",
+      1843
+    ],
+    "aime/coqs-38c44e-0": [
+      "Coqs",
+      2092
+    ],
+    "aime/crete-cote-c38f23-8": [
+      "Crête Côte",
+      1871
+    ],
+    "aime/ecole-aime-2000-c7c793-4": [
+      "École Aime 2000",
+      2091
+    ],
+    "aime/edmond-blanchoz-db35f3-13": [
+      "Edmond Blanchoz",
+      1886
+    ],
+    "aime/edmond-blanchoz-bas-db35f3-52": [
+      "Edmond Blanchoz Bas",
+      1621
+    ],
+    "aime/emile-allais-c38d7e-0": [
+      "Émile Allais",
+      1819
+    ],
+    "aime/etroits-addfaa-0": [
+      "Étroits",
+      1983
+    ],
+    "aime/gavotte-580957-5": [
+      "Gavotte",
+      2251
+    ],
+    "aime/golf-3cd034-0": [
+      "Golf",
+      2039
+    ],
+    "aime/grande-pente-200e87-0": [
+      "Grande Pente",
+      2143
+    ],
+    "aime/halles-2cd92b-21": [
+      "Halles",
+      1819
+    ],
+    "aime/java-47718d-2": [
+      "Java",
+      2155
+    ],
+    "aime/jean-marie-9eea1b-5": [
+      "Jean Marie",
+      1932
+    ],
+    "aime/les-mines-9650a8-0": [
+      "Les Mines",
+      1887
+    ],
+    "aime/loup-garou-74312a-21": [
+      "Loup Garou",
+      1905
+    ],
+    "aime/lovatiere-d1ff30-0": [
+      "Lovatière",
+      1940
+    ],
+    "aime/mont-st-sauveur-f8c577-1": [
+      "Mont St Sauveur",
+      2162
+    ],
+    "aime/morbleu-d95fb9-0": [
+      "Morbleu",
+      2256
+    ],
+    "aime/palsembleu-d19b8a-0": [
+      "Palsembleu",
+      2025
+    ],
+    "aime/pavane-7b77a0-23": [
+      "Pavane",
+      2149
+    ],
+    "aime/praconduit-30b211-1": [
+      "Praconduit",
+      1832
+    ],
+    "aime/reservoir-807d24-0": [
+      "Réservoir",
+      2155
+    ],
+    "aime/samba-798e1f-0": [
+      "Samba",
+      2141
+    ],
+    "aime/sapins-420d41-3": [
+      "Sapins",
+      2050
+    ],
+    "live/bellecote-f8920d-0": [
+      "Bellecôte",
+      2554
+    ],
+    "live/combe-81729a-52": [
+      "Combe",
+      2683
+    ],
+    "live/derochoir-1fb2c7-1": [
+      "Dérochoir",
+      1916
+    ],
+    "live/frete-c27809-10": [
+      "Frête",
+      2452
+    ],
+    "live/lanche-ronde-d1a187-0": [
+      "Lanche Ronde",
+      2456
+    ],
+    "live/rochu-eca6b5-8": [
+      "Rochu",
+      2645
+    ],
+    "champagny/bergerie-be87b5-1": [
+      "Bergerie",
+      1982
+    ],
+    "champagny/borseliers-11f8fd-4": [
+      "Borseliers",
+      2007
+    ],
+    "champagny/bosses-1f41c2-7": [
+      "Bosses",
+      2242
+    ],
+    "champagny/bouquetins-c068c2-6": [
+      "Bouquetins",
+      1893
+    ],
+    "champagny/bozelet-b74cb5-43": [
+      "Bozelet",
+      1871
+    ],
+    "champagny/crepines-a233da-1": [
+      "Crépines",
+      2230
+    ],
+    "champagny/eterlou-5809a6-5": [
+      "Éterlou",
+      2028
+    ],
+    "champagny/geisha-a05d6c-0": [
+      "Geisha",
+      2048
+    ],
+    "champagny/hara-kiri-7064d3-5": [
+      "Hara-Kiri",
+      2223
+    ],
+    "champagny/kamikaze-f64297-5": [
+      "Kamikaze",
+      2147
+    ],
+    "champagny/les-bois-026554-0": [
+      "Les Bois",
+      1720
+    ],
+    "champagny/levasset-bas-01ae69-83": [
+      "Levasset Bas",
+      2102
+    ],
+    "champagny/liaison-verdons-4c0855-5": [
+      "Liaison Verdons",
+      1849
+    ],
+    "champagny/mont-de-la-guerre-8a9059-4": [
+      "Mont de la Guerre",
+      1948
+    ],
+    "champagny/ravine-889020-0": [
+      "Ravine",
+      1823
+    ],
+    "champagny/roc-roc-0": [
+      "Roc",
+      2305
+    ],
+    "champagny/rossa-67dd7a-0": [
+      "Rossa",
+      2257
+    ],
+    "champagny/serac-9c0324-10": [
+      "Sérac",
+      2176
+    ],
+    "champagny/tetras-2ff154-12": [
+      "Tétras",
+      1847
+    ],
+    "champagny/tome-44502e-1": [
+      "Tome",
+      2364
+    ],
+    "montchavin/barrieres-965127-0": [
+      "Barrières",
+      2344
+    ],
+    "montchavin/bauches-413a1e-0": [
+      "Bauches",
+      1979
+    ],
+    "montchavin/bijolin-36ae5a-4": [
+      "Bijolin",
+      1831
+    ],
+    "montchavin/carroley-e7bd94-14": [
+      "Carroley",
+      2115
+    ],
+    "montchavin/coches-aaa884-0": [
+      "Coches",
+      1656
+    ],
+    "montchavin/crozats-930528-0": [
+      "Crozats",
+      2123
+    ],
+    "montchavin/dos-rond-f5fce8-0": [
+      "Dos Rond",
+      2244
+    ],
+    "montchavin/esselet-4559e4-0": [
+      "Esselet",
+      1847
+    ],
+    "montchavin/la-duy-9e5494-8": [
+      "La Duy",
+      1800
+    ],
+    "montchavin/les-murs-e152c8-0": [
+      "Les Murs",
+      2014
+    ],
+    "montchavin/malatray-f879d0-0": [
+      "Malatray",
+      2069
+    ],
+    "montchavin/marmottes-9a8143-0": [
+      "Marmottes",
+      2312
+    ],
+    "montchavin/mont-blanc-d5932f-10": [
+      "Mont Blanc",
+      2202
+    ],
+    "montchavin/montchavin-a10339-12": [
+      "Montchavin",
+      1504
+    ],
+    "montchavin/mouflon-edf897-0": [
+      "Mouflon",
+      1458
+    ],
+    "montchavin/myrtilles-121832-0": [
+      "Myrtilles",
+      1979
+    ],
+    "montchavin/pelees-ce589a-0": [
+      "Pelées",
+      1743
+    ],
+    "montchavin/pierres-blanches-6da38e-47": [
+      "Pierres Blanches",
+      1836
+    ],
+    "montchavin/plan-bois-d921c7-0": [
+      "Plan Bois",
+      1882
+    ],
+    "montchavin/replat-faf259-0": [
+      "Replat",
+      2319
+    ],
+    "montchavin/retour-lac-noir-121832-22": [
+      "Retour Lac Noir",
+      1884
+    ],
+    "montchavin/route-des-bauches-84d758-0": [
+      "Route des Bauches",
+      1723
+    ],
+    "montchavin/salla-9aaddc-0": [
+      "Salla",
+      2254
+    ],
+    "montchavin/teppes-ced64e-3": [
+      "Teppes",
+      2243
+    ],
+    "montalbert/adrets-be7e35-14": [
+      "Adrets",
+      1915
+    ],
+    "montalbert/bois-croizelin-f036d6-29": [
+      "Bois Croizelin",
+      1484
+    ],
+    "montalbert/bovet-cb07c1-0": [
+      "Bovet",
+      1636
+    ],
+    "montalbert/ecole-montalbert-c697e2-1": [
+      "École Montalbert",
+      1383
+    ],
+    "montalbert/fornelet-547a61-0": [
+      "Fornelet",
+      1542
+    ],
+    "montalbert/fornelet-bas-3e1f75-6": [
+      "Fornelet Bas",
+      1429
+    ],
+    "montalbert/gentil-c08dc2-0": [
+      "Gentil",
+      1568
+    ],
+    "montalbert/grenouilles-ac4750-0": [
+      "Grenouilles",
+      1860
+    ],
+    "montalbert/jarsey-jarsey-0": [
+      "Jarsey",
+      1653
+    ],
+    "montalbert/lutins-f30fa1-4": [
+      "Lutins",
+      1758
+    ],
+    "montalbert/maignonne-fa1453-0": [
+      "Maignonne",
+      1733
+    ],
+    "montalbert/montalbert-bas-2c90e4-0": [
+      "Montalbert Bas",
+      1413
+    ],
+    "montalbert/montalbert-haut-f22f24-174": [
+      "Montalbert Haut",
+      1501
+    ],
+    "montalbert/mur-des-adrets-65a2bb-0": [
+      "Mur des Adrets",
+      1865
+    ],
+    "montalbert/plantes-d0c15e-6": [
+      "Plantés",
+      1508
+    ],
+    "montalbert/prajourdan-ab0774-9": [
+      "Prajourdan",
+      1950
+    ],
+    "montalbert/pralioud-fee48c-0": [
+      "Pralioud",
+      1789
+    ],
+    "montalbert/pravendue-1fe532-4": [
+      "Pravendue",
+      1603
+    ],
+    "montalbert/roclisse-aca7c2-14": [
+      "Roclisse",
+      1550
+    ],
+    "centre": [
+      "Ramy",
+      2216
+    ],
+    "bellecote": [
+      "Leitchoums",
+      2156
+    ],
+    "aime": [
+      "Étroits",
+      1878
+    ],
+    "live": [
+      "Frête",
+      2430
+    ],
+    "champagny": [
+      "Rossa",
+      2303
+    ],
+    "montchavin": [
+      "Dos Rond",
+      2232
+    ],
+    "montalbert": [
+      "Grenouilles",
+      1947
+    ]
+  },
+  "villages": [
+    [
+      "Plagne Centre",
+      6878,
+      4670
+    ],
+    [
+      "Plagne Villages",
+      6225,
+      4696
+    ],
+    [
+      "Plagne Soleil",
+      6211,
+      4959
+    ],
+    [
+      "Plagne Bellecôte",
+      5442,
+      5505
+    ],
+    [
+      "Belle Plagne",
+      4658,
+      4955
+    ],
+    [
+      "Plagne Aime 2000",
+      7557,
+      4935
+    ],
+    [
+      "Plagne 1800",
+      6834,
+      5293
+    ],
+    [
+      "La Roche",
+      7246,
+      6619
+    ],
+    [
+      "Champagny-en-Vanoise",
+      5020,
+      1233
+    ],
+    [
+      "Montchavin",
+      3172,
+      9033
+    ],
+    [
+      "Les Coches",
+      3629,
+      8750
+    ],
+    [
+      "Plagne Montalbert",
+      9163,
+      7163
+    ],
+    [
+      "Plan Peisey",
+      1539,
+      8640
+    ],
+    [
+      "La Plagne Vallée",
+      8771,
+      8767
+    ],
+    [
+      "Live 3000",
+      753,
+      4052
+    ]
+  ],
+  "photoTargets": {
+    "live": {
+      "at": [
+        5681.81,
+        -831.81
+      ],
+      "height": 4.91
+    },
+    "heart": {
+      "at": [
+        -1239.82,
+        -1501.02
+      ],
+      "height": 3.8
+    },
+    "ibex": {
+      "at": [
+        -1165.42,
+        -1465.5
+      ],
+      "height": 2.33
+    },
+    "wings": {
+      "at": [
+        1339.37,
+        1972.01
+      ],
+      "height": 2.49
+    },
+    "tunnel": {
+      "at": [
+        1534.72,
+        641.79
+      ],
+      "height": 7.59
+    },
+    "egg": {
+      "at": [
+        -2819.95,
+        425.94
+      ],
+      "height": 1.56
+    },
+    "chamois": {
+      "at": [
+        -662.08,
+        -3377.41
+      ],
+      "height": 1.87
+    },
+    "hazel": {
+      "at": [
+        2923.08,
+        4797.69
+      ],
+      "height": 1.64
+    },
+    "gnome": {
+      "at": [
+        -3862.5,
+        1374.92
+      ],
+      "height": 2.12
+    }
+  },
+  "gallery": [
+    {
+      "set": "photoTargets",
+      "id": "live",
+      "name": "The red lookout",
+      "detail": "Live 3000 · Look to the right as you leave Glaciers 2"
+    },
+    {
+      "set": "photoTargets",
+      "id": "ibex",
+      "name": "The bronze ibex",
+      "detail": "Plagne Centre · Left of Mira, just below Funiplagne"
+    },
+    {
+      "set": "photoTargets",
+      "id": "tunnel",
+      "name": "The light tunnel",
+      "detail": "Plagne Bellecôte · Face the illuminated entrance coming down Tunnel"
+    },
+    {
+      "set": "photoTargets",
+      "id": "egg",
+      "name": "The vintage gondola",
+      "detail": "Plagne Aime 2000 · Right of Pavane, above the Envers chair"
+    },
+    {
+      "set": "photoTargets",
+      "id": "chamois",
+      "name": "The wooden chamois",
+      "detail": "Champagny-en-Vanoise · Left on Bouquetins before Liaison Verdons"
+    },
+    {
+      "set": "photoTargets",
+      "id": "hazel",
+      "name": "The red squirrel",
+      "detail": "Montchavin – Les Coches · Left of Mont Blanc on the approach to Vanoise Express"
+    },
+    {
+      "set": "photoTargets",
+      "id": "gnome",
+      "name": "The forest warden",
+      "detail": "Plagne Montalbert · Right of Adrets, just below Le Fornelet"
+    }
+  ],
+  "frames": [
+    {
+      "set": "photoTargets",
+      "id": "heart",
+      "name": "Heart of the Alps",
+      "detail": "Plagne Centre · Look back towards the hut at the top of Funiplagne."
+    },
+    {
+      "set": "photoTargets",
+      "id": "wings",
+      "name": "The wings of Arpette",
+      "detail": "Plagne Bellecôte · Above the twin belts of Ange, at the Arpette exit."
+    }
+  ]
+}

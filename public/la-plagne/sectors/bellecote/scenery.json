@@ -1,0 +1,27 @@
+{
+  "villages": [[-248,901,301],[487,217,278]],
+  "landmarks": [
+    {"at":[-248,901],"model":"snowfront","front":108,"name":"Plagne Bellecôte","type":"village","clearance":66,"distant":true,"w":110,"d":18,"floors":9},
+    {"at":[487,217],"model":"residence","name":"Belle Plagne","type":"village","clearance":29,"distant":true,"w":48,"d":17,"floors":6,"style":"gable"},
+    {"at":[2888,-1380],"model":"cairn","front":245,"name":"Roche de Mio","type":"summit","clearance":5,"distant":true},
+    {"at":[2729,-1152],"model":"terrace","front":192,"name":"La Roche de Mio","type":"hut","clearance":15},
+    {"at":[102,1933],"model":"chapel","front":208,"name":"Mont Saint-Jacques","type":"summit","clearance":8,"distant":true},
+    {"at":[25,-1070],"model":"hut","front":331,"name":"Col de Forcle","type":"hut","clearance":11},
+    {"at":[1123,1965],"model":"terrace","front":97,"name":"L’Arpette","type":"hut","clearance":15},
+    {"at":[281,-1392],"model":"cairn","front":45,"name":"Roc du Diable","type":"summit","clearance":7},
+    {"at":[1881,704],"model":"picnic","front":182,"name":"Les Inversens","type":"picnic","clearance":8}
+  ],
+  "features": [
+    {"at":[1340,1972],"model":"wings","front":271,"name":"Plagne Ange","clearance":6,"photo":{"id":"wings","name":"The wings of Arpette","aim":[0,2.4,0.63],"detail":"Above the twin belts of Ange, at the Arpette exit.","pair":true}},
+    {"at":[-156,1001],"model":"residence","front":202,"clearance":42,"distant":true,"w":73,"d":19,"floors":9,"style":"terrace"},
+    {"at":[-38,954],"model":"residence","front":156,"clearance":30,"distant":true,"w":52,"d":14,"floors":8,"style":"terrace"},
+    {"at":[554,350],"model":"residence","front":230,"clearance":31,"distant":true,"w":58,"d":14,"floors":7,"style":"gable"},
+    {"at":[456,162],"model":"residence","front":182,"clearance":30,"w":44,"d":12,"floors":5,"style":"gable"},
+    {"at":[1467,662],"model":"tunnel","front":106.62,"name":"Le Tunnel","clearance":18,"photo":{"id":"tunnel","name":"The light tunnel","aim":[0,9.58,70.67],"detail":"Face the illuminated entrance coming down Tunnel"}},
+    {"at":[1191,1879],"model":"spinner","front":2,"name":"Fun Slope","clearance":7},
+    {"at":[770,1696],"model":"spinner","front":21,"clearance":7},
+    {"at":[789,1665],"model":"snail","front":9.86,"clearance":17},
+    {"at":[673,1244],"model":"spinner","front":323,"clearance":7},
+    {"model":"schoolBelt","at":[1299.0,1853.3],"clearance":0,"source":"0992ea9e96be7d2029b170fc8ad3f738adf62a62","path":[[1261.5,1770.5],[1336.4,1936.2]],"name":"Ange"}
+  ]
+}

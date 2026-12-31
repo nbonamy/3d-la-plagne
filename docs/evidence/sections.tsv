@@ -1,0 +1,885 @@
+section	bulletin	name	metres	skis	board
+centre/banzai-c9e6e3-0	11108	Banzaï	118	S000 verdons-sud → france	S000 verdons-sud → france
+centre/biquet-fc1a26-1	11110	Biquet	90	S001 biquet → biquet	S001 biquet → biquet
+centre/boulevard-18960e-2	11112	Boulevard	17	B090 boulevard → boulevard	B090 boulevard → boulevard
+centre/boulevard-18960e-3	11112	Boulevard	150	S002 france → boulevard	S002 france → boulevard
+centre/boulevard-18960e-10	11112	Boulevard	295	S002 france → boulevard	S002 france → boulevard
+centre/boulevard-a3c7d0-5	11112	Boulevard	35	S002 france → boulevard	S002 france → boulevard
+centre/boulevard-a3c7d0-6	11112	Boulevard	96	B083 france → boulevard	B083 france → boulevard
+centre/boulevard-a3c7d0-9	11112	Boulevard	44	B187 melezes → bergerie	B186 melezes → bergerie
+centre/boulevard-5fa170-0	11112	Boulevard	26	S162 indiens → telebus	S162 indiens → telebus
+centre/boulevard-5fa170-1	11112	Boulevard	74	S162 indiens → telebus	S162 indiens → telebus
+centre/boulevard-5fa170-5	11112	Boulevard	80	S162 indiens → telebus	S162 indiens → telebus
+centre/boulevard-5fa170-8	11112	Boulevard	40	S162 indiens → telebus	S162 indiens → telebus
+centre/boulevard-5fa170-11	11112	Boulevard	68	B039 indiens → boulevard	B039 indiens → boulevard
+centre/boulevard-5fa170-14	11112	Boulevard	92	B029 indiens → boulevard	B029 indiens → boulevard
+centre/bridge-f230a3-0	11114	Bridge	153	B009 colosses → biquet	B009 colosses → biquet
+centre/bridge-f230a3-2	11114	Bridge	64	S003 bergerie → france	S003 bergerie → france
+centre/bridge-f230a3-3	11114	Bridge	24	S003 bergerie → france	S003 bergerie → france
+centre/bridge-f230a3-4	11114	Bridge	304	S003 bergerie → france	S003 bergerie → france
+centre/bridge-f230a3-13	11114	Bridge	263	S003 bergerie → france	S003 bergerie → france
+centre/bridge-d8e7e4-0	11114	Bridge	91	S003 bergerie → france	S003 bergerie → france
+centre/capella-988d6e-0	11115	Capella	907	S000 verdons-sud → france	S000 verdons-sud → france
+centre/capella-988d6e-15	11115	Capella	432	S000 verdons-sud → france	S000 verdons-sud → france
+centre/carina-9d74ce-0	11116	Carina	370	B100 funiplagne → france	B100 funiplagne → france
+centre/carina-9d74ce-10	11116	Carina	381	S000 verdons-sud → france	S000 verdons-sud → france
+centre/chevrette-8c1542-0	11117	Chevrette	6	S006 chevrette → chevrette	S006 chevrette → chevrette
+centre/chevrette-8c1542-1	11117	Chevrette	209	S006 chevrette → chevrette	S006 chevrette → chevrette
+centre/dou-du-praz-ba3a2f-0	11118	Dou du Praz	184	S007 dou-du-praz → bergerie	S007 dou-du-praz → bergerie
+centre/dou-du-praz-ba3a2f-3	11118	Dou du Praz	621	S007 dou-du-praz → bergerie	S007 dou-du-praz → bergerie
+centre/dou-du-praz-ba3a2f-15	11118	Dou du Praz	224	S007 dou-du-praz → bergerie	S007 dou-du-praz → bergerie
+centre/dou-du-praz-379f3d-0	11118	Dou du Praz	242	B149 solu → bergerie	B148 solu → bergerie
+centre/ecartee-6ccf1e-0	11119	Écartée	117	B009 colosses → biquet	B009 colosses → biquet
+centre/ecartee-6ccf1e-4	11119	Écartée	181	B067 colosses → dou-du-praz	B067 colosses → dou-du-praz
+centre/ecartee-6ccf1e-8	11119	Écartée	156	B053 colosses → dou-du-praz	B053 colosses → dou-du-praz
+centre/ecartee-3d107f-0	11119	Écartée	118	S008 bergerie → dou-du-praz	S008 bergerie → dou-du-praz
+centre/ecartee-3d107f-2	11119	Écartée	430	S008 bergerie → dou-du-praz	S008 bergerie → dou-du-praz
+centre/ecartee-3d107f-6	11119	Écartée	24	S008 bergerie → dou-du-praz	S008 bergerie → dou-du-praz
+centre/ecartee-3d107f-7	11119	Écartée	55	B101 dou-du-praz → solu	B101 dou-du-praz → solu
+centre/ecartee-3d107f-9	11119	Écartée	101	S161 solu → solu	S161 solu → solu
+centre/ecartee-3d107f-10	11119	Écartée	253	B149 solu → bergerie	B148 solu → bergerie
+centre/ecartee-3d107f-16	11119	Écartée	118	B150 solu → bergerie	B149 solu → bergerie
+centre/ecartee-3d107f-17	11119	Écartée	152	B150 solu → bergerie	B149 solu → bergerie
+centre/frisbee-da2b34-0	11120	Frisbee	624	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/indiens-indian-0	11107	Indiens	122	S010 indiens → indiens	S010 indiens → indiens
+centre/les-croes-77aded-3	11121	Les Croes	166	S011 chevrette → aollets	S011 chevrette → aollets
+centre/les-croes-77aded-6	11121	Les Croes	39	B014 bergerie → france	B014 bergerie → france
+centre/les-croes-77aded-8	11121	Les Croes	43	B014 bergerie → france	B014 bergerie → france
+centre/marie-chantal-f4ed3a-0	11122	Marie Chantal	114	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/marie-chantal-f4ed3a-2	11122	Marie Chantal	214	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/marie-chantal-f4ed3a-3	11122	Marie Chantal	17	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/marie-chantal-f4ed3a-4	11122	Marie Chantal	80	B040 verdons-sud → lovatiere	B040 verdons-sud → lovatiere
+centre/marie-chantal-f4ed3a-5	11122	Marie Chantal	62	S012 colorado → lovatiere	S012 colorado → lovatiere
+centre/marie-chantal-f4ed3a-7	11122	Marie Chantal	580	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/mira-b677e3-0	11123	Mira	21	S013 funiplagne → ~roche-de-mio-1	S013 funiplagne → ~roche-de-mio-1
+centre/mira-b677e3-1	11123	Mira	288	S013 funiplagne → ~roche-de-mio-1	S013 funiplagne → ~roche-de-mio-1
+centre/mira-b677e3-7	11123	Mira	375	S017 funiplagne → aollets	S017 funiplagne → aollets
+centre/mira-bas-b677e3-17	12080	Mira Bas	199	B004 funiplagne → aollets	B004 funiplagne → aollets
+centre/mira-bas-b677e3-19	12080	Mira Bas	104	B004 funiplagne → aollets	B004 funiplagne → aollets
+centre/mira-bas-b677e3-22	12080	Mira Bas	103	B004 funiplagne → aollets	B004 funiplagne → aollets
+centre/mira-bas-b677e3-25	12080	Mira Bas	104	B004 funiplagne → aollets	B004 funiplagne → aollets
+centre/mira-bas-b677e3-28	12080	Mira Bas	97	B004 funiplagne → aollets	B004 funiplagne → aollets
+centre/mira-bas-b677e3-29	12080	Mira Bas	242	S144 aollets → aollets	S144 aollets → aollets
+centre/mira-bas-b677e3-39	12080	Mira Bas	139	S144 aollets → aollets	S144 aollets → aollets
+centre/mira-bas-b677e3-40	12080	Mira Bas	23	S144 aollets → aollets	S144 aollets → aollets
+centre/mira-bas-b677e3-41	12080	Mira Bas	105	B027 colosses → aollets	B027 colosses → aollets
+centre/mira-bas-b677e3-42	12080	Mira Bas	410	S014 bergerie → ~telebus	S014 bergerie → ~telebus
+centre/mira-bas-b677e3-55	12080	Mira Bas	40	B080 bergerie → biquet	B080 bergerie → biquet
+centre/mira-bas-b677e3-59	12080	Mira Bas	17	B014 bergerie → france	B014 bergerie → france
+centre/mira-bas-b677e3-60	12080	Mira Bas	26	S145 bergerie → biquet	S145 bergerie → biquet
+centre/mira-bas-b677e3-61	12080	Mira Bas	258	B014 bergerie → france	B014 bergerie → france
+centre/mira-bas-b677e3-69	12080	Mira Bas	213	B014 bergerie → france	B014 bergerie → france
+centre/mira-bas-66fed3-0	12080	Mira Bas	77	S144 aollets → aollets	S144 aollets → aollets
+centre/mira-bas-66fed3-1	12080	Mira Bas	78	S017 funiplagne → aollets	S017 funiplagne → aollets
+centre/mira-bas-77aded-0	12080	Mira Bas	50	S003 bergerie → france	S003 bergerie → france
+centre/mira-bas-77aded-1	12080	Mira Bas	114	S017 funiplagne → aollets	S017 funiplagne → aollets
+centre/petite-rochette-850061-0	11124	Petite Rochette	1307	S013 funiplagne → ~roche-de-mio-1	S013 funiplagne → ~roche-de-mio-1
+centre/puy-du-fou-112c62-1	11125	Puy du Fou	109	S012 colorado → lovatiere	S012 colorado → lovatiere
+centre/puy-du-fou-112c62-3	11125	Puy du Fou	440	S012 colorado → lovatiere	S012 colorado → lovatiere
+centre/puy-du-fou-112c62-11	11125	Puy du Fou	251	S012 colorado → lovatiere	S012 colorado → lovatiere
+centre/puy-du-fou-112c62-14	11125	Puy du Fou	88	S016 colorado → indiens	S016 colorado → indiens
+centre/puy-du-fou-112c62-16	11125	Puy du Fou	513	S016 colorado → indiens	S016 colorado → indiens
+centre/ramy-ba6c35-0	11126	Ramy	132	S017 funiplagne → aollets	S017 funiplagne → aollets
+centre/ramy-ba6c35-3	11126	Ramy	857	S017 funiplagne → aollets	S017 funiplagne → aollets
+centre/rochette-9edf5d-0	11414	Rochette	1379	S018 funiplagne → france	S018 funiplagne → france
+centre/soleil-30d5bd-0	11128	Soleil	222	S019 dou-du-praz → dou-du-praz	S019 dou-du-praz → dou-du-praz
+centre/soleil-30d5bd-6	11128	Soleil	80	B167 dou-du-praz → solu	B166 dou-du-praz → solu
+centre/trieuse-haut-5a8fcd-0	11129	Trieuse Haut	171	B041 colosses → aollets	B041 colosses → aollets
+centre/trieuse-haut-9f4313-0	11129	Trieuse Haut	112	B020 aollets → aollets	B020 aollets → aollets
+centre/trieuse-haut-9f4313-3	11129	Trieuse Haut	114	B053 colosses → dou-du-praz	B053 colosses → dou-du-praz
+centre/trieuse-haut-317097-0	11129	Trieuse Haut	70	B129 bergerie → dou-du-praz	B128 bergerie → dou-du-praz
+centre/trieuse-haut-317097-1	11129	Trieuse Haut	591	S020 bergerie → col-de-forcle	S020 bergerie → col-de-forcle
+centre/vega-abc41c-0	11130	Vega	276	S021 funiplagne → france	S021 funiplagne → france
+centre/vega-abc41c-7	11130	Vega	189	S021 funiplagne → france	S021 funiplagne → france
+centre/verdons-bd3228-0	11131	Verdons	253	S000 verdons-sud → france	S000 verdons-sud → france
+centre/verdons-bd3228-7	11131	Verdons	595	S022 verdons-sud → lovatiere	S022 verdons-sud → lovatiere
+centre/verdons-bd3228-24	11131	Verdons	359	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/verdons-bd3228-32	11131	Verdons	59	B081 verdons-sud → becoin	B081 verdons-sud → becoin
+centre/verdons-bd3228-34	11131	Verdons	102	S053 cretes → becoin	S053 cretes → becoin
+centre/buffalo-kids-kids-0	11096	Buffalo Kids	82	S020 bergerie → col-de-forcle	S020 bergerie → col-de-forcle
+centre/buffalo-kids-kids-2	11096	Buffalo Kids	141	S141 bergerie → dou-du-praz	S141 bergerie → dou-du-praz
+centre/buffalo-park-buffalo-0	11151	Buffalo Park	505	S142 colorado → lovatiere	S142 colorado → lovatiere
+centre/stade-de-la-chevrette-d778ba-0	71748	Stade de la Chevrette	220	S143 chevrette → chevrette	S143 chevrette → chevrette
+centre/stade-des-aollets-aolletsslalom-0	71747	Stade des Aollets	431	S144 aollets → aollets	S144 aollets → aollets
+centre/stade-plagne-villages-villagesslalom-0	71745	Stade Plagne Villages	204	S145 bergerie → biquet	S145 bergerie → biquet
+centre/link-a3c7d0-11			10	B149 solu → bergerie	B148 solu → bergerie
+centre/link-f230a3-21			59	S021 funiplagne → france	S003 bergerie → france
+centre/link-f230a3-23			129	B090 boulevard → boulevard	B090 boulevard → boulevard
+centre/link-f230a3-26			26	B159 indiens → funiplagne	B158 indiens → funiplagne
+centre/link-112c62-31			65	S016 colorado → indiens	S016 colorado → indiens
+centre/link-2c4689-0			40	S000 verdons-sud → france	S000 verdons-sud → france
+centre/link-2c4689-1			40	B090 boulevard → boulevard	B090 boulevard → boulevard
+centre/link-9c65ca-0			214	B102 colorado → lovatiere	B102 colorado → lovatiere
+centre/link-3820d7-6			92	S003 bergerie → france	S003 bergerie → france
+centre/link-3820d7-8			383	S003 bergerie → france	S003 bergerie → france
+centre/link-17c8fd-0			12	B004 funiplagne → aollets	B004 funiplagne → aollets
+centre/link-e20cc4-0			39	B130 bergerie → dou-du-praz	B129 bergerie → dou-du-praz
+centre/link-5b91ee-0			36	S019 dou-du-praz → dou-du-praz	S019 dou-du-praz → dou-du-praz
+centre/link-5b91ee-1			19	B101 dou-du-praz → solu	B101 dou-du-praz → solu
+centre/link-9c305c-0			32	B015 funiplagne → aollets	B015 funiplagne → aollets
+centre/link-9c305c-2			82	S144 aollets → aollets	S144 aollets → aollets
+centre/link-7e26f8-0			40	S145 bergerie → biquet	S145 bergerie → biquet
+centre/link-8dae22-0			47	S143 chevrette → chevrette	S143 chevrette → chevrette
+centre/link-c2e22d-0			40	S006 chevrette → chevrette	S006 chevrette → chevrette
+centre/link-3f70cc-0			22	B131 chevrette → chevrette	B130 chevrette → chevrette
+centre/link-3f70cc-2			10	B131 chevrette → chevrette	B130 chevrette → chevrette
+centre/link-3a9b7d-0			89	S014 bergerie → ~telebus	S014 bergerie → ~telebus
+centre/link-d998a0-0			160	B090 boulevard → boulevard	B090 boulevard → boulevard
+centre/link-edb150-1			65	S000 verdons-sud → france	S000 verdons-sud → france
+centre/link-e50cdf-0			61	S000 verdons-sud → france	S000 verdons-sud → france
+centre/link-27a0d1-0			32	S002 france → boulevard	S002 france → boulevard
+centre/link-2acada-0			49	B042 verdons-sud → lovatiere	B042 verdons-sud → lovatiere
+centre/link-2acada-1			74	S012 colorado → lovatiere	S012 colorado → lovatiere
+centre/link-2acada-2			124	B082 colorado → indiens	B082 colorado → indiens
+centre/link-e22da8-0			121	B009 colosses → biquet	B009 colosses → biquet
+centre/link-e22da8-2			252	B009 colosses → biquet	B009 colosses → biquet
+centre/link-49a94a-0			116	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/link-8120c4-0			14	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/link-bf9be6-0			16	S002 france → boulevard	B029 indiens → boulevard
+centre/link-47cac9-0			31	B151 indiens → colorado	B150 indiens → colorado
+centre/link-962f1e-3			60	S009 verdons-sud → lovatiere	S009 verdons-sud → lovatiere
+centre/link-chevrette-0			8	B188 chevrette → chevrette	B187 chevrette → chevrette
+centre/link-bergerie-0			171	B152 bergerie → dou-du-praz	B151 bergerie → dou-du-praz
+centre/link-praz-in-0			33	S008 bergerie → dou-du-praz	S008 bergerie → dou-du-praz
+centre/link-praz-0			29	B101 dou-du-praz → solu	B101 dou-du-praz → solu
+centre/link-aollets-0			196	B028 aollets → aollets	B028 aollets → aollets
+centre/link-villages-0			297	B168 biquet → bergerie	B167 biquet → bergerie
+centre/link-telebus-0			42	S162 indiens → telebus	S162 indiens → telebus
+centre/link-telebus-1			33	B029 indiens → boulevard	B029 indiens → boulevard
+centre/link-villages-upper-1			131	B194 telebus → biquet	B193 telebus → biquet
+centre/link-rochette-0			60	B054 lovatiere → lovatiere	B054 lovatiere → lovatiere
+centre/link-melezes-0			96	B083 france → boulevard	B083 france → boulevard
+centre/link-centre-front-0			34	B034 becoin → lovatiere	B034 becoin → lovatiere
+centre/link-west-front-0			55	S158 indiens → colorado	S158 indiens → colorado
+centre/link-west-front-2			35	S158 indiens → colorado	S158 indiens → colorado
+centre/link-west-front-4			104	B091 indiens → lovatiere	B091 indiens → lovatiere
+centre/link-becoin-walk-0			62	B091 indiens → lovatiere	B091 indiens → lovatiere
+centre/link-bergerie-lunch-0			94	B021 colosses → aollets	B021 colosses → aollets
+centre/link-bergerie-lunch-2			48	B021 colosses → aollets	B021 colosses → aollets
+centre/link-salle-0			34	S159 indiens → funiplagne	S159 indiens → funiplagne
+bellecote/arolles-e1c32b-4	3592	Arolles	65	B009 colosses → biquet	B009 colosses → biquet
+bellecote/arolles-e1c32b-6	3592	Arolles	23	B084 colosses → col-de-forcle	B084 colosses → col-de-forcle
+bellecote/arolles-e1c32b-7	3592	Arolles	304	B085 colosses → col-de-forcle	B085 colosses → col-de-forcle
+bellecote/arolles-e1c32b-19	3592	Arolles	458	B084 colosses → col-de-forcle	B084 colosses → col-de-forcle
+bellecote/arolles-e1c32b-33	3592	Arolles	468	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/arolles-e1c32b-49	3592	Arolles	103	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/arolles-e1c32b-52	3592	Arolles	183	B068 bergerie → blanchets	B068 bergerie → blanchets
+bellecote/arolles-e1c32b-58	3592	Arolles	264	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/arolles-048088-0	3592	Arolles	66	B069 bergerie → blanchets	B069 bergerie → blanchets
+bellecote/arolles-048088-1	3592	Arolles	264	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/arolles-048088-4	3592	Arolles	116	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/arolles-75a6ee-0	3592	Arolles	133	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/arpette-7dabf9-0	3593	Arpette	32	B169 arpette → ange	B168 arpette → ange
+bellecote/arpette-7dabf9-2	3593	Arpette	182	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/arpette-7dabf9-5	3593	Arpette	201	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/arpette-7dabf9-9	3593	Arpette	152	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/arpette-7dabf9-10	3593	Arpette	456	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/arpette-7dabf9-16	3593	Arpette	357	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/arpette-7dabf9-22	3593	Arpette	22	B022 salla → blanchets	B022 salla → blanchets
+bellecote/arpette-7dabf9-23	3593	Arpette	96	S146 salla → blanchets	S146 salla → blanchets
+bellecote/arpette-7dabf9-26	3593	Arpette	187	S146 salla → blanchets	S146 salla → blanchets
+bellecote/arpette-7dabf9-32	3593	Arpette	58	S146 salla → blanchets	S146 salla → blanchets
+bellecote/arpette-7dabf9-35	3593	Arpette	251	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/arpette-7dabf9-41	3593	Arpette	176	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/arpette-7dabf9-45	3593	Arpette	225	S146 salla → blanchets	S025 belle-plagne → blanchets
+bellecote/arpette-7dabf9-53	3593	Arpette	22	B153 belle-plagne → arpette	B152 belle-plagne → arpette
+bellecote/arpette-7dabf9-55	3593	Arpette	43	S163 ourson → arpette	S163 ourson → arpette
+bellecote/belle-plagne-dccac3-0	3594	Belle Plagne	195	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/belle-plagne-dccac3-2	3594	Belle Plagne	371	B043 quillis → tapis-belle-plagne	B043 quillis → tapis-belle-plagne
+bellecote/belle-plagne-dccac3-6	3594	Belle Plagne	48	S042 inversens → tapis-belle-plagne	S042 inversens → tapis-belle-plagne
+bellecote/belle-plagne-dccac3-8	3594	Belle Plagne	225	S042 inversens → tapis-belle-plagne	S042 inversens → tapis-belle-plagne
+bellecote/belle-plagne-dccac3-19	3594	Belle Plagne	131	B070 quillis → tapis-belle-plagne	B070 quillis → tapis-belle-plagne
+bellecote/belle-plagne-dccac3-22	3594	Belle Plagne	74	B103 col-de-forcle → col-de-forcle	B103 col-de-forcle → col-de-forcle
+bellecote/belle-plagne-fd7fcc-0	3594	Belle Plagne	479	B043 quillis → tapis-belle-plagne	B043 quillis → tapis-belle-plagne
+bellecote/belle-plagne-fd7fcc-14	3594	Belle Plagne	55	B043 quillis → tapis-belle-plagne	B043 quillis → tapis-belle-plagne
+bellecote/belle-plagne-fd7fcc-19	3594	Belle Plagne	21	B055 tyrolien → blanchets	B055 tyrolien → blanchets
+bellecote/belle-plagne-fd7fcc-20	3594	Belle Plagne	60	B055 tyrolien → blanchets	B055 tyrolien → blanchets
+bellecote/belle-plagne-fd7fcc-23	3594	Belle Plagne	174	S025 belle-plagne → blanchets	S025 belle-plagne → blanchets
+bellecote/belle-plagne-fd7fcc-31	3594	Belle Plagne	753	S025 belle-plagne → blanchets	S025 belle-plagne → blanchets
+bellecote/belle-plagne-71ca08-8	3594	Belle Plagne	44	B104 tapis-belle-plagne → blanchets	B104 tapis-belle-plagne → blanchets
+bellecote/belle-plagne-debutant-3faa83-1	12189	Belle Plagne Débutant	172	B073 quillis → tapis-belle-plagne	B073 quillis → tapis-belle-plagne
+bellecote/belle-plagne-debutant-71ca08-0	12189	Belle Plagne Débutant	175	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/blanchets-0731e7-0	3595	Blanchets	21	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/blanchets-0731e7-2	3595	Blanchets	43	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/blanchets-0731e7-7	3595	Blanchets	50	B154 blanchets → roche-de-mio-2	B153 blanchets → roche-de-mio-2
+bellecote/blanchets-0731e7-15	3595	Blanchets	156	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/blanchets-0731e7-21	3595	Blanchets	516	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/blanchets-0731e7-28	3595	Blanchets	110	B056 quillis → tapis-belle-plagne	B056 quillis → tapis-belle-plagne
+bellecote/blanchets-9c6241-0	3595	Blanchets	89	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/blanchets-93e46e-0	3595	Blanchets	402	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/blanchets-62e203-0	3595	Blanchets	42	B105 quillis → roche-de-mio-2	B105 quillis → roche-de-mio-2
+bellecote/blanchets-62e203-1	3595	Blanchets	128	B155 quillis → roche-de-mio-2	B154 quillis → roche-de-mio-2
+bellecote/blanchets-62e203-7	3595	Blanchets	111	B086 quillis → tapis-belle-plagne	B086 quillis → tapis-belle-plagne
+bellecote/bretelle-trieuse-599606-0	3596	Bretelle Trieuse	528	S028 dou-du-praz → roche-de-mio-1	S028 dou-du-praz → roche-de-mio-1
+bellecote/dunes-bd77fc-0	3597	Dunes	917	S029 salla → ~belle-plagne	S029 salla → ~belle-plagne
+bellecote/fun-slope-ca8514-0	11181	Fun Slope	47	S029 salla → ~belle-plagne	S029 salla → ~belle-plagne
+bellecote/fun-slope-ca8514-3	11181	Fun Slope	1731	S146 salla → blanchets	S146 salla → blanchets
+bellecote/inversens-6a2cce-0	12111	Inversens	1556	S030 inversens → inversens	S030 inversens → inversens
+bellecote/laines-7cd548-0	3599	Lainés	844	S031 ange → ~belle-plagne	S031 ange → ~belle-plagne
+bellecote/laines-7cd548-15	3599	Lainés	362	S031 ange → ~belle-plagne	S031 ange → ~belle-plagne
+bellecote/laines-7cd548-32	3599	Lainés	226	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/laines-7cd548-43	3599	Lainés	141	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/laines-7cd548-48	3599	Lainés	51	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/laines-7cd548-51	3599	Lainés	41	S034 inversens → tyrolien	B155 tyrolien → tyrolien
+bellecote/laines-7cd548-53	3599	Lainés	96	S034 inversens → tyrolien	S034 inversens → tyrolien
+bellecote/laines-7cd548-57	3599	Lainés	66	B055 tyrolien → blanchets	B055 tyrolien → blanchets
+bellecote/leitchoums-05c432-0	3600	Leitchoums	756	S032 roche-de-mio-1 → col-de-forcle	S032 roche-de-mio-1 → col-de-forcle
+bellecote/leitchoums-05c432-25	3600	Leitchoums	28	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/leitchoums-93e46e-4	3600	Leitchoums	739	S139 col-de-forcle → col-de-forcle	S139 col-de-forcle → col-de-forcle
+bellecote/levasset-haut-01ae69-3	3601	Levasset Haut	30	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/levasset-haut-01ae69-4	3601	Levasset Haut	89	B074 carella → inversens	B074 carella → inversens
+bellecote/levasset-haut-01ae69-6	3601	Levasset Haut	373	S030 inversens → inversens	S030 inversens → inversens
+bellecote/levasset-haut-01ae69-15	3601	Levasset Haut	316	B132 inversens → plateau-de-carella	B131 inversens → plateau-de-carella
+bellecote/levasset-haut-01ae69-23	3601	Levasset Haut	395	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/levasset-haut-01ae69-34	3601	Levasset Haut	921	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/levasset-haut-01ae69-51	3601	Levasset Haut	34	B031 carella → carella	B031 carella → carella
+bellecote/levasset-haut-01ae69-53	3601	Levasset Haut	138	B024 carella → carella	B024 carella → carella
+bellecote/levasset-haut-01ae69-55	3601	Levasset Haut	411	S087 plateau-de-carella → verdons-sud	S087 plateau-de-carella → verdons-sud
+bellecote/levasset-haut-01ae69-73	3601	Levasset Haut	69	S087 plateau-de-carella → verdons-sud	S087 plateau-de-carella → verdons-sud
+bellecote/lognan-d1ca28-0	3602	Lognan	840	S034 inversens → tyrolien	S034 inversens → tyrolien
+bellecote/lognan-d1ca28-18	3602	Lognan	134	S034 inversens → tyrolien	S034 inversens → tyrolien
+bellecote/mio-7c9d68-0	3603	Mio	40	S035 carella → plateau-de-carella	S035 carella → plateau-de-carella
+bellecote/mio-7c9d68-1	3603	Mio	744	S035 carella → plateau-de-carella	S035 carella → plateau-de-carella
+bellecote/ours-d19bf1-0	3604	Ours	90	S013 funiplagne → ~roche-de-mio-1	S013 funiplagne → ~roche-de-mio-1
+bellecote/ours-d19bf1-1	3604	Ours	249	S032 roche-de-mio-1 → col-de-forcle	S032 roche-de-mio-1 → col-de-forcle
+bellecote/ours-d19bf1-7	3604	Ours	237	S023 col-de-forcle → col-de-forcle	S023 col-de-forcle → col-de-forcle
+bellecote/ours-5673d0-0	3604	Ours	617	S036 col-de-forcle → tapis-belle-plagne	S036 col-de-forcle → tapis-belle-plagne
+bellecote/ours-5673d0-7	3604	Ours	53	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/ours-5673d0-8	3604	Ours	286	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/ours-5673d0-13	3604	Ours	610	B071 col-de-forcle → blanchets	B071 col-de-forcle → blanchets
+bellecote/ourson-a2fd12-0	3605	Ourson	196	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/ourson-a2fd12-12	3605	Ourson	116	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/ourson-a2fd12-15	3605	Ourson	23	S163 ourson → arpette	S163 ourson → arpette
+bellecote/pentue-89353d-0	72057	Pentue	291	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/quillis-311f23-0	3606	Quillis	241	S039 quillis → quillis	S039 quillis → quillis
+bellecote/quillis-311f23-7	3606	Quillis	96	S039 quillis → quillis	S039 quillis → quillis
+bellecote/rhodos-5ea856-0	3607	Rhodos	393	S020 bergerie → col-de-forcle	S020 bergerie → col-de-forcle
+bellecote/rhodos-5ea856-17	3607	Rhodos	219	S020 bergerie → col-de-forcle	S020 bergerie → col-de-forcle
+bellecote/rhodos-5ea856-27	3607	Rhodos	66	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/roc-du-diable-1cb333-0	3608	Roc du Diable	611	S041 quillis → roche-de-mio-2	S041 quillis → roche-de-mio-2
+bellecote/roc-du-diable-1cb333-27	3608	Roc du Diable	69	B106 quillis → ~roche-de-mio-1	B106 quillis → ~roche-de-mio-1
+bellecote/roc-du-diable-1cb333-29	3608	Roc du Diable	29	S032 roche-de-mio-1 → col-de-forcle	S032 roche-de-mio-1 → col-de-forcle
+bellecote/sources-71a90b-0	3609	Sources	2419	S042 inversens → tapis-belle-plagne	S042 inversens → tapis-belle-plagne
+bellecote/stade-de-belle-plagne-belleslalom-0	12070	Stade de Belle Plagne	638	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/trieuse-bas-93e46e-17	3610	Trieuse Bas	218	S043 bergerie → roche-de-mio-1	S043 bergerie → roche-de-mio-1
+bellecote/trieuse-bas-01e2ec-0	3610	Trieuse Bas	110	S028 dou-du-praz → roche-de-mio-1	S028 dou-du-praz → roche-de-mio-1
+bellecote/trieuse-bas-01e2ec-4	3610	Trieuse Bas	275	B087 bergerie → blanchets	B087 bergerie → blanchets
+bellecote/trieuse-bas-258391-0	3610	Trieuse Bas	429	S028 dou-du-praz → roche-de-mio-1	S028 dou-du-praz → roche-de-mio-1
+bellecote/trieuse-bas-258391-17	3610	Trieuse Bas	18	B133 belle-plagne → belle-plagne	B132 belle-plagne → belle-plagne
+bellecote/tunnel-deda3d-0	3611	Tunnel	40	S030 inversens → inversens	S030 inversens → inversens
+bellecote/tunnel-4652ab-0	3611	Tunnel	48	S030 inversens → inversens	S030 inversens → inversens
+bellecote/tunnel-4652ab-1	3611	Tunnel	1839	S034 inversens → tyrolien	S034 inversens → tyrolien
+bellecote/tunnel-342768-0	3611	Tunnel	140	S034 inversens → tyrolien	S034 inversens → tyrolien
+bellecote/tunnel-ee73fc-0	3611	Tunnel	617	B032 inversens → ~belle-plagne	B032 inversens → ~belle-plagne
+bellecote/tunnel-ee73fc-8	3611	Tunnel	195	B057 ange → ~belle-plagne	B057 ange → ~belle-plagne
+bellecote/tunnel-ee73fc-14	3611	Tunnel	61	B023 salla → blanchets	B023 salla → blanchets
+bellecote/link-93e46e-15			122	S139 col-de-forcle → col-de-forcle	S139 col-de-forcle → col-de-forcle
+bellecote/link-93e46e-19			110	B069 bergerie → blanchets	B069 bergerie → blanchets
+bellecote/link-8d36d5-0			198	B084 colosses → col-de-forcle	B084 colosses → col-de-forcle
+bellecote/link-e659c0-0			47	S036 col-de-forcle → tapis-belle-plagne	S036 col-de-forcle → tapis-belle-plagne
+bellecote/link-e659c0-2			169	S036 col-de-forcle → tapis-belle-plagne	S036 col-de-forcle → tapis-belle-plagne
+bellecote/link-8fca46-0			82	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/link-8fca46-5			191	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/link-ece4b2-1			187	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/link-da5701-0			84	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/link-da5701-2			322	S037 tyrolien → ourson	S037 tyrolien → ourson
+bellecote/link-cd3de9-0			296	B058 tyrolien → blanchets	B058 tyrolien → blanchets
+bellecote/link-a3a017-0			324	B072 tyrolien → blanchets	B072 tyrolien → blanchets
+bellecote/link-70ba1f-0			348	S034 inversens → tyrolien	S034 inversens → tyrolien
+bellecote/link-d90bfe-0			31	S025 belle-plagne → blanchets	S165 belle-plagne → colosses
+bellecote/link-d90bfe-2			38	S165 belle-plagne → colosses	S165 belle-plagne → colosses
+bellecote/link-029608-0			27	S025 belle-plagne → blanchets	S025 belle-plagne → blanchets
+bellecote/link-029608-2			16	S025 belle-plagne → blanchets	S025 belle-plagne → blanchets
+bellecote/link-826e84-2			26	B169 arpette → ange	B168 arpette → ange
+bellecote/link-577b58-0			83	S096 crozats → ange	S096 crozats → ange
+bellecote/link-91636f-0			47	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/link-91636f-2			11	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/link-91636f-3			62	S030 inversens → inversens	S030 inversens → inversens
+bellecote/link-727281-0			25	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/link-fd99d9-0			182	B180 quillis → carella	B179 quillis → carella
+bellecote/link-fd99d9-7			30	S095 rossa → carella	S095 rossa → carella
+bellecote/link-29ee43-0			61	B107 rossa → carella	B107 rossa → carella
+bellecote/link-2c6827-0			35	S101 inversens → bauches	S101 inversens → bauches
+bellecote/link-bb428d-0			50	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/link-school-apron-0			47	B043 quillis → tapis-belle-plagne	B043 quillis → tapis-belle-plagne
+bellecote/link-carpet-top-0			48	B073 quillis → tapis-belle-plagne	B073 quillis → tapis-belle-plagne
+bellecote/link-bell-terrace-0			68	S024 ange → ~belle-plagne	S024 ange → ~belle-plagne
+bellecote/link-bell-terrace-2			217	S025 belle-plagne → blanchets	S025 belle-plagne → blanchets
+bellecote/link-bell-steps-0			56	B133 belle-plagne → belle-plagne	B132 belle-plagne → belle-plagne
+bellecote/link-bell-steps-2			102	S163 ourson → arpette	S163 ourson → arpette
+bellecote/link-ourson-0			55	S163 ourson → arpette	S163 ourson → arpette
+bellecote/link-arpette-front-0			85	B134 ourson → ourson	B133 ourson → ourson
+bellecote/link-bell-forecourt-0			146	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+bellecote/link-bell-forecourt-3			122	B135 belle-plagne → colosses	B134 belle-plagne → colosses
+bellecote/link-colosses-0			29	B009 colosses → biquet	B009 colosses → biquet
+bellecote/link-colosses-base-0			43	B108 belle-plagne → blanchets	B108 belle-plagne → blanchets
+bellecote/link-blanchets-base-0			28	B109 belle-plagne → colosses	B109 belle-plagne → colosses
+bellecote/link-forcle-top-0			8	B156 quillis → roche-de-mio-2	B153 blanchets → roche-de-mio-2
+bellecote/link-forcle-top-1			36	B105 quillis → roche-de-mio-2	B105 quillis → roche-de-mio-2
+bellecote/link-forcle-top-3			65	S032 roche-de-mio-1 → col-de-forcle	S032 roche-de-mio-1 → col-de-forcle
+bellecote/link-forcle-change-0			34	B110 quillis → roche-de-mio-2	B110 quillis → roche-de-mio-2
+bellecote/link-mio-hub-0			47	B189 roche-de-mio-2 → ~roche-de-mio-2	B188 roche-de-mio-2 → ~roche-de-mio-2
+bellecote/link-carella-0			28	S033 carella → plateau-de-carella	S033 carella → plateau-de-carella
+bellecote/link-upper-mio-0			42	B074 carella → inversens	B074 carella → inversens
+bellecote/link-rejoin-0			29	S026 quillis → tapis-belle-plagne	S026 quillis → tapis-belle-plagne
+bellecote/link-forcle-ridge-0			39	S041 quillis → roche-de-mio-2	S041 quillis → roche-de-mio-2
+bellecote/link-forcle-ridge-1			110	S041 quillis → roche-de-mio-2	S041 quillis → roche-de-mio-2
+bellecote/link-quillis-0			66	B157 quillis → quillis	B156 quillis → quillis
+bellecote/link-carella-lower-0			34	B136 quillis → carella	B135 quillis → carella
+bellecote/link-plateau-0			24	B024 carella → carella	B024 carella → carella
+bellecote/link-village-0			62	B030 col-de-forcle → blanchets	B030 col-de-forcle → blanchets
+aime/andre-martzolf-12526b-0	11182	André Martzolf	852	S045 dromadaire → roche	S045 dromadaire → roche
+aime/andre-martzolf-12526b-8	11182	André Martzolf	495	S045 dromadaire → roche	S045 dromadaire → roche
+aime/coqs-38c44e-0	11183	Coqs	1082	S046 becoin → adrets	S046 becoin → adrets
+aime/crete-cote-c38f23-4	11185	Crête Côte	105	S047 plagne-1800 → plagne-1800	S047 plagne-1800 → plagne-1800
+aime/crete-cote-c38f23-8	11185	Crête Côte	569	S047 plagne-1800 → plagne-1800	S047 plagne-1800 → plagne-1800
+aime/crete-cote-25c63e-0	11185	Crête Côte	118	B137 dromadaire → plagne-1800	B136 dromadaire → plagne-1800
+aime/ecole-aime-2000-c7c793-0	11186	École Aime 2000	73	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/ecole-aime-2000-c7c793-1	11186	École Aime 2000	136	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/ecole-aime-2000-c7c793-4	11186	École Aime 2000	189	S048 aime-la-plagne → aime-la-plagne	S048 aime-la-plagne → aime-la-plagne
+aime/ecole-aime-2000-7bb3b3-1	11186	École Aime 2000	52	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/ecole-aime-2000-7bb3b3-3	11186	École Aime 2000	93	B048 aime-la-plagne → melezes	B048 aime-la-plagne → melezes
+aime/ecole-aime-2000-b8f996-0	11186	École Aime 2000	79	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/ecole-aime-2000-ec7828-3	11186	École Aime 2000	182	S169 stade → stade	S169 stade → stade
+aime/edmond-blanchoz-db35f3-0	11184	Edmond Blanchoz	83	B059 dromadaire → adrets	B059 dromadaire → adrets
+aime/edmond-blanchoz-db35f3-1	11184	Edmond Blanchoz	121	S045 dromadaire → roche	S045 dromadaire → roche
+aime/edmond-blanchoz-db35f3-5	11184	Edmond Blanchoz	329	B059 dromadaire → adrets	B059 dromadaire → adrets
+aime/edmond-blanchoz-db35f3-13	11184	Edmond Blanchoz	535	S049 telemetro → adrets	S049 telemetro → adrets
+aime/edmond-blanchoz-db35f3-28	11184	Edmond Blanchoz	213	S049 telemetro → adrets	S049 telemetro → adrets
+aime/edmond-blanchoz-db35f3-34	11184	Edmond Blanchoz	85	S046 becoin → adrets	S046 becoin → adrets
+aime/edmond-blanchoz-bas-db35f3-37	12079	Edmond Blanchoz Bas	466	S050 grenouilles → roche	S050 grenouilles → roche
+aime/edmond-blanchoz-bas-db35f3-45	12079	Edmond Blanchoz Bas	155	S050 grenouilles → roche	S050 grenouilles → roche
+aime/edmond-blanchoz-bas-db35f3-52	12079	Edmond Blanchoz Bas	891	S050 grenouilles → roche	S050 grenouilles → roche
+aime/edmond-blanchoz-bas-db35f3-69	12079	Edmond Blanchoz Bas	125	S045 dromadaire → roche	S045 dromadaire → roche
+aime/emile-allais-70b81d-0	11187	Émile Allais	19	B088 golf → ~telemetro	B088 golf → ~telemetro
+aime/emile-allais-70b81d-2	11187	Émile Allais	119	S056 golf → adrets	S056 golf → adrets
+aime/emile-allais-70b81d-6	11187	Émile Allais	595	B111 golf → adrets	B111 golf → adrets
+aime/emile-allais-31d4f1-0	11187	Émile Allais	88	S049 telemetro → adrets	S049 telemetro → adrets
+aime/emile-allais-c38d7e-0	11187	Émile Allais	775	S051 telemetro → roche	S051 telemetro → roche
+aime/emile-allais-1aa22b-0	11187	Émile Allais	7	B138 dromadaire → dromadaire	B137 dromadaire → dromadaire
+aime/emile-allais-1aa22b-1	11187	Émile Allais	30	S049 telemetro → adrets	S049 telemetro → adrets
+aime/emile-allais-1aa22b-2	11187	Émile Allais	133	S049 telemetro → adrets	S049 telemetro → adrets
+aime/emile-allais-77ae11-0	11187	Émile Allais	55	B033 telemetro → adrets	B033 telemetro → adrets
+aime/emile-allais-77ae11-1	11187	Émile Allais	95	S049 telemetro → adrets	S049 telemetro → adrets
+aime/etroits-addfaa-0	12107	Étroits	1700	S052 cretes → adrets	S052 cretes → adrets
+aime/etroits-87ea32-1	12107	Étroits	1016	S052 cretes → adrets	S052 cretes → adrets
+aime/etroits-87ea32-24	12107	Étroits	161	S046 becoin → adrets	S046 becoin → adrets
+aime/etroits-87ea32-30	12107	Étroits	6	S046 becoin → adrets	S046 becoin → adrets
+aime/gavotte-580957-1	12108	Gavotte	163	S052 cretes → adrets	S052 cretes → adrets
+aime/gavotte-580957-5	12108	Gavotte	1164	S053 cretes → becoin	S053 cretes → becoin
+aime/gavotte-e7266e-0	12108	Gavotte	652	S053 cretes → becoin	S053 cretes → becoin
+aime/golf-a6fde3-3	11190	Golf	24	S056 golf → adrets	S056 golf → adrets
+aime/golf-a6fde3-6	11190	Golf	18	B088 golf → ~telemetro	B088 golf → ~telemetro
+aime/golf-a6fde3-7	11190	Golf	57	B088 golf → ~telemetro	B088 golf → ~telemetro
+aime/golf-a6fde3-9	11190	Golf	40	B088 golf → ~telemetro	B088 golf → ~telemetro
+aime/golf-5fdfac-0	11190	Golf	51	B088 golf → ~telemetro	B088 golf → ~telemetro
+aime/golf-5fdfac-3	11190	Golf	69	B089 envers → dromadaire	B089 envers → dromadaire
+aime/golf-5fdfac-4	11190	Golf	38	S049 telemetro → adrets	S049 telemetro → adrets
+aime/golf-5fdfac-5	11190	Golf	78	S045 dromadaire → roche	S045 dromadaire → roche
+aime/golf-5fdfac-6	11190	Golf	211	S168 dromadaire → golf	S168 dromadaire → golf
+aime/golf-5fdfac-9	11190	Golf	48	S168 dromadaire → golf	S168 dromadaire → golf
+aime/golf-3cd034-0	11190	Golf	239	S045 dromadaire → roche	S045 dromadaire → roche
+aime/golf-503af1-0	11190	Golf	31	B089 envers → dromadaire	B089 envers → dromadaire
+aime/golf-503af1-1	11190	Golf	70	B089 envers → dromadaire	B089 envers → dromadaire
+aime/grande-pente-200e87-0	12109	Grande Pente	960	S055 cretes → becoin	S055 cretes → becoin
+aime/halles-2cd92b-0	11192	Halles	265	B044 telemetro → adrets	B044 telemetro → adrets
+aime/halles-2cd92b-21	11192	Halles	306	S046 becoin → adrets	S046 becoin → adrets
+aime/java-47718d-2	11193	Java	747	S057 becoin → becoin	S057 becoin → becoin
+aime/java-47718d-13	11193	Java	65	S055 cretes → becoin	S055 cretes → becoin
+aime/jean-marie-9eea1b-0	11194	Jean Marie	29	S058 aime-la-plagne → melezes	S058 aime-la-plagne → melezes
+aime/jean-marie-9eea1b-2	11194	Jean Marie	94	S058 aime-la-plagne → melezes	S058 aime-la-plagne → melezes
+aime/jean-marie-9eea1b-5	11194	Jean Marie	465	S058 aime-la-plagne → melezes	S058 aime-la-plagne → melezes
+aime/les-mines-9650a8-0	11197	Les Mines	156	S059 france → melezes	S059 france → melezes
+aime/loup-garou-74312a-0	11195	Loup Garou	17	S002 france → boulevard	S002 france → boulevard
+aime/loup-garou-74312a-1	11195	Loup Garou	233	S059 france → melezes	S059 france → melezes
+aime/loup-garou-74312a-21	11195	Loup Garou	267	S060 france → melezes	S060 france → melezes
+aime/loup-garou-74312a-40	11195	Loup Garou	112	S059 france → melezes	S059 france → melezes
+aime/loup-garou-74312a-45	11195	Loup Garou	27	B045 france → praconduit	B045 france → praconduit
+aime/loup-garou-74312a-46	11195	Loup Garou	70	B045 france → praconduit	B045 france → praconduit
+aime/loup-garou-garou-0	11195	Loup Garou	80	S061 aime-la-plagne → praconduit	S061 aime-la-plagne → praconduit
+aime/loup-garou-garou-1	11195	Loup Garou	128	B190 praconduit → plagne-1800	B189 praconduit → plagne-1800
+aime/lovatiere-d1ff30-0	11196	Lovatière	457	S061 aime-la-plagne → praconduit	S061 aime-la-plagne → praconduit
+aime/lovatiere-d1ff30-9	11196	Lovatière	73	S061 aime-la-plagne → praconduit	S061 aime-la-plagne → praconduit
+aime/lovatiere-d1ff30-10	11196	Lovatière	49	S061 aime-la-plagne → praconduit	S061 aime-la-plagne → praconduit
+aime/mont-st-sauveur-f8c577-0	11198	Mont St Sauveur	99	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/mont-st-sauveur-f8c577-1	11198	Mont St Sauveur	517	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/mont-st-sauveur-f8c577-11	11198	Mont St Sauveur	74	B046 becoin → lovatiere	B046 becoin → lovatiere
+aime/mont-st-sauveur-f8c577-13	11198	Mont St Sauveur	193	B034 becoin → lovatiere	B034 becoin → lovatiere
+aime/mont-st-sauveur-f8c577-17	11198	Mont St Sauveur	38	B034 becoin → lovatiere	B034 becoin → lovatiere
+aime/mont-st-sauveur-f8c577-18	11198	Mont St Sauveur	307	B034 becoin → lovatiere	B034 becoin → lovatiere
+aime/mont-st-sauveur-f8c577-24	11198	Mont St Sauveur	54	B034 becoin → lovatiere	B034 becoin → lovatiere
+aime/mont-st-sauveur-f8c577-26	11198	Mont St Sauveur	75	B034 becoin → lovatiere	B034 becoin → lovatiere
+aime/mont-st-sauveur-f8c577-27	11198	Mont St Sauveur	52	B158 indiens → indiens	B157 indiens → indiens
+aime/mont-st-sauveur-f8c577-28	11198	Mont St Sauveur	23	S159 indiens → funiplagne	S159 indiens → funiplagne
+aime/mont-st-sauveur-f8c577-30	11198	Mont St Sauveur	35	S159 indiens → funiplagne	S159 indiens → funiplagne
+aime/mont-st-sauveur-f8c577-32	11198	Mont St Sauveur	23	B159 indiens → funiplagne	B158 indiens → funiplagne
+aime/mont-st-sauveur-f8c577-33	11198	Mont St Sauveur	82	B090 boulevard → boulevard	B090 boulevard → boulevard
+aime/mont-st-sauveur-12d46d-0	11198	Mont St Sauveur	151	B047 becoin → aime-la-plagne	B047 becoin → aime-la-plagne
+aime/mont-st-sauveur-7edb88-0	11198	Mont St Sauveur	329	S053 cretes → becoin	S053 cretes → becoin
+aime/morbleu-d95fb9-0	11580	Morbleu	771	S063 becoin → adrets	S063 becoin → adrets
+aime/palsembleu-d19b8a-0	12110	Palsembleu	782	S056 golf → adrets	S056 golf → adrets
+aime/pavane-7b77a0-0	11200	Pavane	54	S046 becoin → adrets	S046 becoin → adrets
+aime/pavane-7b77a0-3	11200	Pavane	47	S046 becoin → adrets	S046 becoin → adrets
+aime/pavane-7b77a0-5	11200	Pavane	128	S046 becoin → adrets	S046 becoin → adrets
+aime/pavane-7b77a0-10	11200	Pavane	94	S046 becoin → adrets	S046 becoin → adrets
+aime/pavane-7b77a0-13	11200	Pavane	240	S046 becoin → adrets	S046 becoin → adrets
+aime/pavane-7b77a0-17	11200	Pavane	142	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/pavane-7b77a0-21	11200	Pavane	83	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/pavane-7b77a0-23	11200	Pavane	266	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/pavane-7b77a0-29	11200	Pavane	48	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/pavane-3f701f-3	11200	Pavane	27	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/pavane-3f701f-4	11200	Pavane	74	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/pavane-3f701f-5	11200	Pavane	47	B112 envers → aime-la-plagne	B112 envers → aime-la-plagne
+aime/pavane-3f701f-7	11200	Pavane	206	B112 envers → aime-la-plagne	B112 envers → aime-la-plagne
+aime/pavane-3f701f-11	11200	Pavane	30	B112 envers → aime-la-plagne	B112 envers → aime-la-plagne
+aime/pavane-3f701f-12	11200	Pavane	78	S048 aime-la-plagne → aime-la-plagne	S048 aime-la-plagne → aime-la-plagne
+aime/pavane-3f701f-14	11200	Pavane	49	B060 aime-la-plagne → lovatiere	B060 aime-la-plagne → lovatiere
+aime/pavane-3f701f-16	11200	Pavane	233	B048 aime-la-plagne → melezes	B048 aime-la-plagne → melezes
+aime/praconduit-30b211-1	11201	Praconduit	108	S066 praconduit → praconduit	S066 praconduit → praconduit
+aime/reservoir-807d24-0	11202	Réservoir	670	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/samba-798e1f-0	11203	Samba	354	S068 becoin → aime-la-plagne	S068 becoin → aime-la-plagne
+aime/samba-798e1f-5	11203	Samba	62	B034 becoin → lovatiere	B034 becoin → lovatiere
+aime/sapins-420d41-1	11204	Sapins	89	S045 dromadaire → roche	S045 dromadaire → roche
+aime/sapins-420d41-3	11204	Sapins	293	S045 dromadaire → roche	S045 dromadaire → roche
+aime/sapins-420d41-6	11204	Sapins	43	B160 dromadaire → golf	B159 dromadaire → golf
+aime/sapins-420d41-7	11204	Sapins	8	B113 telemetro → golf	B113 telemetro → golf
+aime/slalom-yuge-93c97f-1	11680	Slalom Yuge	296	S148 dromadaire → dromadaire	S148 dromadaire → dromadaire
+aime/slalom-yuge-93c97f-5	11680	Slalom Yuge	26	S149 dromadaire → dromadaire	S149 dromadaire → dromadaire
+aime/slalom-yuge-93c97f-6	11680	Slalom Yuge	54	B113 telemetro → golf	B113 telemetro → golf
+aime/stade-dromadaire-dromasl-0	71746	Stade Dromadaire	347	S149 dromadaire → dromadaire	S149 dromadaire → dromadaire
+aime/stade-jean-luc-cretier-3d0dfa-0	12068	Stade Jean-Luc Crétier	1017	S150 becoin → becoin	S150 becoin → becoin
+aime/link-2d8789-1			47	B170 praconduit → praconduit	B169 praconduit → praconduit
+aime/link-1546b9-0			198	B048 aime-la-plagne → melezes	B048 aime-la-plagne → melezes
+aime/link-1546b9-8			21	B048 aime-la-plagne → melezes	B048 aime-la-plagne → melezes
+aime/link-43c817-0			257	S058 aime-la-plagne → melezes	S058 aime-la-plagne → melezes
+aime/link-43c817-4			9	S058 aime-la-plagne → melezes	S058 aime-la-plagne → melezes
+aime/link-bada74-1			108	B114 envers → ~telemetro	B114 envers → ~telemetro
+aime/link-05c191-1			22	S045 dromadaire → roche	S045 dromadaire → roche
+aime/link-05c191-2			62	S045 dromadaire → roche	S045 dromadaire → roche
+aime/link-f41cf7-0			125	S168 dromadaire → golf	S168 dromadaire → golf
+aime/link-0c27c4-1			92	B075 aime-la-plagne → melezes	B075 aime-la-plagne → melezes
+aime/link-75f9cb-0			21	B061 aime-la-plagne → melezes	B061 aime-la-plagne → melezes
+aime/link-aime-ecole-0			55	S048 aime-la-plagne → aime-la-plagne	S048 aime-la-plagne → aime-la-plagne
+aime/link-ecole-finish-0			26	S062 becoin → aime-la-plagne	S062 becoin → aime-la-plagne
+aime/link-becoin-0			40	S053 cretes → becoin	S053 cretes → becoin
+aime/link-becoin-1			19	B091 indiens → lovatiere	B091 indiens → lovatiere
+aime/link-stade-0			14	B115 envers → stade	B115 envers → stade
+aime/link-stade-1			37	S048 aime-la-plagne → aime-la-plagne	S048 aime-la-plagne → aime-la-plagne
+aime/link-stade-finish-0			63	S169 stade → stade	S169 stade → stade
+aime/link-sapins-0			28	S069 dromadaire → dromadaire	S069 dromadaire → dromadaire
+aime/link-yuge-0			74	S148 dromadaire → dromadaire	S148 dromadaire → dromadaire
+aime/link-dromadaire-0			21	S148 dromadaire → dromadaire	S148 dromadaire → dromadaire
+aime/link-dromadaire-1			75	B033 telemetro → adrets	B033 telemetro → adrets
+aime/link-allais-0			56	B139 dromadaire → adrets	B138 dromadaire → adrets
+aime/link-front-0			21	S047 plagne-1800 → plagne-1800	S047 plagne-1800 → plagne-1800
+aime/link-walk-0			62	B061 aime-la-plagne → melezes	B061 aime-la-plagne → melezes
+aime/link-telemetro-0			100	S170 indiens → telemetro	S170 indiens → telemetro
+aime/link-telemetro-2			55	B092 indiens → telebus	B092 indiens → telebus
+aime/link-arcade-0			172	B115 envers → stade	B115 envers → stade
+aime/link-telemetro-upper-0			137	S065 becoin → ~telemetro	S065 becoin → ~telemetro
+aime/link-telemetro-upper-2			100	S049 telemetro → adrets	S049 telemetro → adrets
+aime/link-nursery-0			96	B093 aime-la-plagne → praconduit	B093 aime-la-plagne → praconduit
+aime/link-praconduit-0			26	B170 praconduit → praconduit	B169 praconduit → praconduit
+aime/link-pavane-golf-0			72	B114 envers → ~telemetro	B114 envers → ~telemetro
+live/bellecote-f8920d-0	3626	Bellecôte	2629	S070 glaciers-2 → chalet-de-bellecote	S070 glaciers-2 → chalet-de-bellecote
+live/combe-81729a-1	3628	Combe	14	S070 glaciers-2 → chalet-de-bellecote	S070 glaciers-2 → chalet-de-bellecote
+live/combe-81729a-2	3628	Combe	480	S071 glaciers-2 → glaciers-2	S071 glaciers-2 → glaciers-2
+live/combe-81729a-31	3628	Combe	344	B116 glaciers-2 → glaciers-2	B116 glaciers-2 → glaciers-2
+live/combe-81729a-44	3628	Combe	418	B116 glaciers-2 → glaciers-2	B116 glaciers-2 → glaciers-2
+live/combe-81729a-51	3628	Combe	9	S071 glaciers-2 → glaciers-2	S071 glaciers-2 → glaciers-2
+live/combe-81729a-52	3628	Combe	1621	S071 glaciers-2 → glaciers-2	S071 glaciers-2 → glaciers-2
+live/combe-81729a-78	3628	Combe	49	B117 glaciers-2 → ~glaciers-1	B117 glaciers-2 → ~glaciers-1
+live/combe-17c69d-0	3628	Combe	370	S071 glaciers-2 → glaciers-2	S071 glaciers-2 → glaciers-2
+live/combe-98bbe4-0	3628	Combe	378	B140 glaciers-2 → glaciers-2	B139 glaciers-2 → glaciers-2
+live/derochoir-1fb2c7-1	3629	Dérochoir	2208	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+live/frete-c27809-1	3631	Frête	286	S074 chalet-de-bellecote → chalet-de-bellecote	S074 chalet-de-bellecote → chalet-de-bellecote
+live/frete-c27809-7	3631	Frête	54	B117 glaciers-2 → ~glaciers-1	B117 glaciers-2 → ~glaciers-1
+live/frete-c27809-10	3631	Frête	869	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+live/frete-c27809-17	3631	Frête	252	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+live/lanche-ronde-d1a187-0	3632	Lanche Ronde	824	S074 chalet-de-bellecote → chalet-de-bellecote	S074 chalet-de-bellecote → chalet-de-bellecote
+live/rochu-eca6b5-0	3633	Rochu	485	S070 glaciers-2 → chalet-de-bellecote	S070 glaciers-2 → chalet-de-bellecote
+live/rochu-eca6b5-8	3633	Rochu	1898	S075 glaciers-2 → chalet-de-bellecote	S075 glaciers-2 → chalet-de-bellecote
+live/link-a7dffe-0			98	S071 glaciers-2 → glaciers-2	S071 glaciers-2 → glaciers-2
+live/link-323080-0			67	S035 carella → plateau-de-carella	S035 carella → plateau-de-carella
+live/link-chalet-0			16	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+live/link-chalet-1			18	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+live/link-rochu-0			243	S070 glaciers-2 → chalet-de-bellecote	S070 glaciers-2 → chalet-de-bellecote
+live/link-mio-return-0			77	B171 carella → ~roche-de-mio-2	B170 carella → ~roche-de-mio-2
+live/link-aerolive-1			60	B141 carella → plateau-de-carella	B140 carella → plateau-de-carella
+live/link-col-0			74	B172 chalet-de-bellecote → ~glaciers-1	B171 chalet-de-bellecote → ~glaciers-1
+live/link-col-3			66	B172 chalet-de-bellecote → ~glaciers-1	B171 chalet-de-bellecote → ~glaciers-1
+champagny/bergerie-be87b5-1	3638	Bergerie	92	S076 aiglon → aiglon	S076 aiglon → aiglon
+champagny/boarder-cross-champagny-6a6d33-0	11094	Boarder Cross Champagny	787	S151 rossa → rossa	S151 rossa → rossa
+champagny/borseliers-11f8fd-4	3639	Borseliers	466	S077 borseliers → borseliers	S077 borseliers → borseliers
+champagny/borseliers-11f8fd-11	3639	Borseliers	340	S077 borseliers → borseliers	S077 borseliers → borseliers
+champagny/bosses-1f41c2-0	3640	Bosses	191	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bosses-1f41c2-7	3640	Bosses	699	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bosses-4a9807-0	3640	Bosses	95	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bosses-d4c746-0	3640	Bosses	221	B035 verdons-sud → verdons-sud	B035 verdons-sud → verdons-sud
+champagny/bouquetins-36947f-0	12112	Bouquetins	67	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-36947f-3	12112	Bouquetins	72	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-c068c2-0	12112	Bouquetins	117	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-c068c2-3	12112	Bouquetins	48	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-c068c2-5	12112	Bouquetins	153	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-c068c2-6	12112	Bouquetins	206	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-61cc05-0	12112	Bouquetins	64	S079 champagny → borseliers	S079 champagny → borseliers
+champagny/bouquetins-61cc05-2	12112	Bouquetins	125	S077 borseliers → borseliers	S077 borseliers → borseliers
+champagny/bozelet-b74cb5-0	3641	Bozelet	62	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-1	3641	Bozelet	194	S084 verdons-sud → verdons-sud	S084 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-4	3641	Bozelet	250	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/bozelet-b74cb5-10	3641	Bozelet	183	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/bozelet-b74cb5-18	3641	Bozelet	314	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/bozelet-b74cb5-22	3641	Bozelet	344	B016 verdons-sud → verdons-sud	B016 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-26	3641	Bozelet	837	B010 verdons-sud → verdons-sud	B010 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-37	3641	Bozelet	85	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-40	3641	Bozelet	103	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-43	3641	Bozelet	942	S080 verdons-sud → verdons-sud	S080 verdons-sud → verdons-sud
+champagny/bozelet-b74cb5-69	3641	Bozelet	124	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/bozelet-c7a33a-0	3641	Bozelet	332	B010 verdons-sud → verdons-sud	B010 verdons-sud → verdons-sud
+champagny/bozelet-fbec91-0	3641	Bozelet	233	B011 verdons-sud → verdons-sud	B011 verdons-sud → verdons-sud
+champagny/bozelet-fbec91-5	3641	Bozelet	347	B017 verdons-sud → verdons-sud	B017 verdons-sud → verdons-sud
+champagny/crepines-a233da-0	3642	Crépines	6	S081 rossa → rossa	S081 rossa → rossa
+champagny/crepines-a233da-1	3642	Crépines	1343	S081 rossa → rossa	S081 rossa → rossa
+champagny/crepines-a233da-13	3642	Crépines	223	S081 rossa → rossa	S081 rossa → rossa
+champagny/eterlou-5809a6-1	3643	Éterlou	148	S082 eterlou → aiglon	S082 eterlou → aiglon
+champagny/eterlou-5809a6-5	3643	Éterlou	350	S082 eterlou → aiglon	S082 eterlou → aiglon
+champagny/eterlou-5809a6-16	3643	Éterlou	81	S082 eterlou → aiglon	S082 eterlou → aiglon
+champagny/eterlou-fbe900-0	3643	Éterlou	278	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/geisha-a05d6c-0	3644	Geisha	2260	S083 roche-de-mio-1 → verdons-sud	S083 roche-de-mio-1 → verdons-sud
+champagny/geisha-77f220-0	3644	Geisha	302	B062 plateau-de-carella → borseliers	B062 plateau-de-carella → borseliers
+champagny/geisha-77f220-5	3644	Geisha	185	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/hara-kiri-7064d3-0	3645	Hara-Kiri	134	S084 verdons-sud → verdons-sud	S084 verdons-sud → verdons-sud
+champagny/hara-kiri-7064d3-5	3645	Hara-Kiri	869	S084 verdons-sud → verdons-sud	S084 verdons-sud → verdons-sud
+champagny/hara-kiri-7064d3-35	3645	Hara-Kiri	346	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/hara-kiri-ee94c6-0	3645	Hara-Kiri	441	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/kamikaze-f64297-0	3646	Kamikaze	590	S085 verdons-sud → verdons-sud	S085 verdons-sud → verdons-sud
+champagny/kamikaze-f64297-5	3646	Kamikaze	628	S085 verdons-sud → verdons-sud	S085 verdons-sud → verdons-sud
+champagny/les-bois-026554-0	3647	Les Bois	1461	S086 champagny → champagny	S086 champagny → champagny
+champagny/les-bois-026554-31	3647	Les Bois	686	S086 champagny → champagny	S086 champagny → champagny
+champagny/levasset-bas-01ae69-74	3648	Levasset Bas	62	S087 plateau-de-carella → verdons-sud	S087 plateau-de-carella → verdons-sud
+champagny/levasset-bas-01ae69-76	3648	Levasset Bas	237	S087 plateau-de-carella → verdons-sud	S087 plateau-de-carella → verdons-sud
+champagny/levasset-bas-01ae69-83	3648	Levasset Bas	1545	S087 plateau-de-carella → verdons-sud	S087 plateau-de-carella → verdons-sud
+champagny/levasset-bas-01ae69-130	3648	Levasset Bas	100	S083 roche-de-mio-1 → verdons-sud	S083 roche-de-mio-1 → verdons-sud
+champagny/levasset-bas-01ae69-134	3648	Levasset Bas	346	S083 roche-de-mio-1 → verdons-sud	S083 roche-de-mio-1 → verdons-sud
+champagny/liaison-verdons-88592e-1	3649	Liaison Verdons	98	S088 champagny → verdons-sud	S088 champagny → verdons-sud
+champagny/liaison-verdons-4c0855-5	3649	Liaison Verdons	154	S088 champagny → verdons-sud	S088 champagny → verdons-sud
+champagny/mont-de-la-guerre-8a9059-0	3650	Mont de la Guerre	251	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/mont-de-la-guerre-8a9059-4	3650	Mont de la Guerre	2954	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/mont-de-la-guerre-8a9059-50	3650	Mont de la Guerre	2238	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/mont-de-la-guerre-8a9059-144	3650	Mont de la Guerre	401	S089 verdons-sud → champagny	S089 verdons-sud → champagny
+champagny/mont-de-la-guerre-8a9059-150	3650	Mont de la Guerre	129	S086 champagny → champagny	S086 champagny → champagny
+champagny/ravine-889020-0	3651	Ravine	366	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/roc-7f8417-0	11041	Roc	162	S091 rossa → verdons-sud	S091 rossa → verdons-sud
+champagny/roc-roc-0	11041	Roc	358	S091 rossa → verdons-sud	S091 rossa → verdons-sud
+champagny/rossa-67dd7a-0	3653	Rossa	1235	S081 rossa → rossa	S081 rossa → rossa
+champagny/rossa-67dd7a-7	3653	Rossa	166	B161 rossa → rossa	B160 rossa → rossa
+champagny/rossa-2ff154-0	3653	Rossa	123	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/rossa-2ff154-3	3653	Rossa	13	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/rossa-2ff154-5	3653	Rossa	365	B119 borseliers-3 → eterlou	B119 borseliers-3 → eterlou
+champagny/rossa-2ff154-9	3653	Rossa	19	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/rossa-2ff154-11	3653	Rossa	79	B142 aiglon → ~champagny	B141 aiglon → ~champagny
+champagny/serac-9c0324-0	3654	Sérac	34	S091 rossa → verdons-sud	S091 rossa → verdons-sud
+champagny/serac-9c0324-2	3654	Sérac	687	S093 rossa → rossa	S093 rossa → rossa
+champagny/serac-9c0324-10	3654	Sérac	835	S093 rossa → rossa	S093 rossa → rossa
+champagny/stade-de-champagny-a63d9f-0	12077	Stade de Champagny	596	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/tetras-2ff154-12	3652	Tétras	471	S086 champagny → champagny	S086 champagny → champagny
+champagny/tome-44502e-1	3655	Tome	279	S091 rossa → verdons-sud	S091 rossa → verdons-sud
+champagny/tome-44502e-5	3655	Tome	137	S091 rossa → verdons-sud	S091 rossa → verdons-sud
+champagny/tome-44502e-7	3655	Tome	16	S095 rossa → carella	S095 rossa → carella
+champagny/tome-44502e-8	3655	Tome	73	S095 rossa → carella	S095 rossa → carella
+champagny/tome-7f8417-10	3655	Tome	219	B118 rossa → carella	B118 rossa → carella
+champagny/link-962f1e-2			17	S000 verdons-sud → france	S000 verdons-sud → france
+champagny/link-9c0324-18			129	S081 rossa → rossa	S081 rossa → rossa
+champagny/link-2ff154-4			22	B119 borseliers-3 → eterlou	B119 borseliers-3 → eterlou
+champagny/link-5db67f-0			328	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/link-5db67f-7			106	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/link-5db67f-12			70	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/link-a51b82-0			45	B011 verdons-sud → verdons-sud	B011 verdons-sud → verdons-sud
+champagny/link-a11578-0			956	B018 verdons-sud → champagny	B018 verdons-sud → champagny
+champagny/link-383e89-2			201	B019 verdons-sud → champagny	B019 verdons-sud → champagny
+champagny/link-383e89-13			178	S086 champagny → champagny	S086 champagny → champagny
+champagny/link-8a62be-0			33	S078 verdons-sud → verdons-sud	S078 verdons-sud → verdons-sud
+champagny/link-d11ce0-0			248	B094 champagny → borseliers	B094 champagny → borseliers
+champagny/link-6cc6eb-0			39	B063 champagny → champagny	B063 champagny → champagny
+champagny/link-568a1b-0			18	S076 aiglon → aiglon	S076 aiglon → aiglon
+champagny/link-568a1b-1			44	B120 aiglon → aiglon	B120 aiglon → aiglon
+champagny/link-bdfb33-2			135	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/link-ae5fcb-0			53	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/link-ae5fcb-4			50	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/link-abdffe-0			64	B143 aiglon → ~champagny	B142 aiglon → ~champagny
+champagny/link-abdffe-1			62	B120 aiglon → aiglon	B120 aiglon → aiglon
+champagny/link-a88195-0			8	S176 aiglon → eterlou	S176 aiglon → eterlou
+champagny/link-b43efd-0			110	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/link-b43efd-1			118	B119 borseliers-3 → eterlou	B119 borseliers-3 → eterlou
+champagny/link-77033e-0			76	B064 champagny → borseliers	B064 champagny → borseliers
+champagny/link-b10ad8-0			111	B173 eterlou → ~champagny	B172 eterlou → ~champagny
+champagny/link-b10ad8-2			34	S086 champagny → champagny	S086 champagny → champagny
+champagny/link-le-planay-0			28	S086 champagny → champagny	S086 champagny → champagny
+champagny/link-le-planay-1			45	B096 champagny → champagny	B096 champagny → champagny
+champagny/link-slalom-0			149	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/link-slalom-out-0			30	S152 borseliers → borseliers	S152 borseliers → borseliers
+champagny/link-rossa-0			26	B097 borseliers-3 → eterlou	B097 borseliers-3 → eterlou
+champagny/link-aiglon-0			125	B120 aiglon → aiglon	B120 aiglon → aiglon
+champagny/link-aiglon-school-0			55	S176 aiglon → eterlou	S176 aiglon → eterlou
+champagny/link-aiglon-exit-0			334	B174 eterlou → aiglon	B173 eterlou → aiglon
+champagny/link-cross-0			59	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/link-cross-2			47	B095 borseliers-3 → eterlou	B095 borseliers-3 → eterlou
+champagny/link-upper-borseliers-0			61	B162 borseliers-3 → rossa	B161 borseliers-3 → rossa
+champagny/link-restaurant-0			66	B120 aiglon → aiglon	B120 aiglon → aiglon
+montchavin/barrieres-965127-0	3663	Barrières	446	S096 crozats → ange	S096 crozats → ange
+montchavin/barrieres-965127-11	3663	Barrières	201	B049 crozats → ~belle-plagne	B049 crozats → ~belle-plagne
+montchavin/bauches-413a1e-0	3664	Bauches	1730	S097 bauches → bauches	S097 bauches → bauches
+montchavin/bauches-413a1e-113	3664	Bauches	72	B065 replat → bauches	B065 replat → bauches
+montchavin/bauches-413a1e-117	3664	Bauches	115	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+montchavin/bauches-413a1e-125	3664	Bauches	226	B076 replat → bauches	B076 replat → bauches
+montchavin/bauches-413a1e-136	3664	Bauches	39	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+montchavin/bijolin-36ae5a-1	3665	Bijolin	26	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/bijolin-36ae5a-2	3665	Bijolin	73	S098 lac-noir → bijolin	S098 lac-noir → bijolin
+montchavin/bijolin-36ae5a-4	3665	Bijolin	189	S098 lac-noir → bijolin	S098 lac-noir → bijolin
+montchavin/bijolin-be7e0b-0	3665	Bijolin	70	B066 pierres-blanches → bijolin	B066 pierres-blanches → bijolin
+montchavin/bijolin-be7e0b-3	3665	Bijolin	51	B066 pierres-blanches → bijolin	B066 pierres-blanches → bijolin
+montchavin/boarder-cross-riders-nation-9ea42a-1	12081	Boarder Cross Riders Nation	34	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/boarder-cross-riders-nation-9ea42a-2	12081	Boarder Cross Riders Nation	545	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/boarder-cross-riders-nation-9ea42a-8	12081	Boarder Cross Riders Nation	84	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/carroley-e7bd94-0	3666	Carroley	258	S099 replat → crozats	S099 replat → crozats
+montchavin/carroley-e7bd94-4	3666	Carroley	83	S099 replat → crozats	S099 replat → crozats
+montchavin/carroley-e7bd94-6	3666	Carroley	180	S099 replat → crozats	S099 replat → crozats
+montchavin/carroley-e7bd94-9	3666	Carroley	131	S099 replat → crozats	S099 replat → crozats
+montchavin/carroley-e7bd94-14	3666	Carroley	286	S099 replat → crozats	S099 replat → crozats
+montchavin/carroley-e7bd94-22	3666	Carroley	23	S119 crozats → crozats	S099 replat → crozats
+montchavin/coches-aaa884-0	3667	Coches	1226	S100 lac-noir → telebuffette	S100 lac-noir → telebuffette
+montchavin/coches-aaa884-19	3667	Coches	304	S100 lac-noir → telebuffette	S100 lac-noir → telebuffette
+montchavin/crozats-930528-0	3668	Crozats	1419	S101 inversens → bauches	S101 inversens → bauches
+montchavin/crozats-930528-33	3668	Crozats	263	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+montchavin/dos-rond-f5fce8-0	12074	Dos Rond	530	S102 replat → plan-leschaux	S102 replat → plan-leschaux
+montchavin/dos-rond-f5fce8-3	12074	Dos Rond	439	B077 replat → ~lac-noir	B077 replat → ~lac-noir
+montchavin/dos-rond-71df74-0	12074	Dos Rond	276	S102 replat → plan-leschaux	S102 replat → plan-leschaux
+montchavin/dos-rond-71df74-4	12074	Dos Rond	44	S102 replat → plan-leschaux	S102 replat → plan-leschaux
+montchavin/esselet-4559e4-0	3670	Esselet	1081	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/la-duy-9e5494-0	3671	La Duy	35	B050 lac-noir → ~telebuffette	B050 lac-noir → ~telebuffette
+montchavin/la-duy-9e5494-1	3671	La Duy	186	B050 lac-noir → ~telebuffette	B050 lac-noir → ~telebuffette
+montchavin/la-duy-9e5494-7	3671	La Duy	107	B012 pierres-blanches → ~telebuffette	B012 pierres-blanches → ~telebuffette
+montchavin/la-duy-9e5494-8	3671	La Duy	190	S100 lac-noir → telebuffette	S100 lac-noir → telebuffette
+montchavin/les-murs-e152c8-0	3672	Les Murs	309	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/les-murs-d95fbf-0	3672	Les Murs	219	B012 pierres-blanches → ~telebuffette	B012 pierres-blanches → ~telebuffette
+montchavin/malatray-f879d0-0	3673	Malatray	1064	S106 replat → bauches	S106 replat → bauches
+montchavin/malatray-020478-0	3673	Malatray	67	S097 bauches → bauches	S097 bauches → bauches
+montchavin/malatray-020478-2	3673	Malatray	192	S072 glaciers-1 → bauches	S072 glaciers-1 → bauches
+montchavin/marmottes-9a8143-0	3674	Marmottes	1070	S107 crozats → inversens	S107 crozats → inversens
+montchavin/mont-blanc-d5932f-1	3675	Mont Blanc	264	S099 replat → crozats	S099 replat → crozats
+montchavin/mont-blanc-d5932f-9	3675	Mont Blanc	50	S102 replat → plan-leschaux	S102 replat → plan-leschaux
+montchavin/mont-blanc-d5932f-10	3675	Mont Blanc	667	S108 bijolin → plan-leschaux	S108 bijolin → plan-leschaux
+montchavin/mont-blanc-d5932f-16	3675	Mont Blanc	257	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/mont-blanc-d5932f-23	3675	Mont Blanc	97	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/mont-blanc-7dab27-0	3675	Mont Blanc	294	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/mont-blanc-7dab27-10	3675	Mont Blanc	629	B077 replat → ~lac-noir	B077 replat → ~lac-noir
+montchavin/mont-blanc-7dab27-28	3675	Mont Blanc	34	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/mont-blanc-7dab27-30	3675	Mont Blanc	92	B181 plan-bois → petits-loups	B180 plan-bois → petits-loups
+montchavin/mont-blanc-7dab27-32	3675	Mont Blanc	80	S183 petits-loups → petits-loups	S183 petits-loups → petits-loups
+montchavin/mont-blanc-7dab27-35	3675	Mont Blanc	54	B036 petits-loups → ~telebuffette	B036 petits-loups → ~telebuffette
+montchavin/mont-blanc-7dab27-36	3675	Mont Blanc	119	B036 petits-loups → ~telebuffette	B036 petits-loups → ~telebuffette
+montchavin/mont-blanc-7dab27-37	3675	Mont Blanc	648	B036 petits-loups → ~telebuffette	B036 petits-loups → ~telebuffette
+montchavin/mont-blanc-7dab27-43	3675	Mont Blanc	129	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/mont-blanc-7dab27-47	3675	Mont Blanc	222	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/mont-blanc-7dab27-52	3675	Mont Blanc	63	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/mont-blanc-7dab27-53	3675	Mont Blanc	14	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/mont-blanc-7dab27-54	3675	Mont Blanc	244	B025 lac-noir → vanoise-express	B025 lac-noir → vanoise-express
+montchavin/mont-blanc-7dab27-62	3675	Mont Blanc	151	B025 lac-noir → vanoise-express	B025 lac-noir → vanoise-express
+montchavin/mont-blanc-7dab27-66	3675	Mont Blanc	484	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/mont-blanc-7dab27-75	3675	Mont Blanc	194	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/mont-blanc-7dab27-83	3675	Mont Blanc	7	B037 montchavin → patinoire	B037 montchavin → patinoire
+montchavin/mont-blanc-7dab27-85	3675	Mont Blanc	225	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/mont-blanc-7dab27-91	3675	Mont Blanc	207	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/mont-blanc-7dab27-96	3675	Mont Blanc	58	S110 petit-sauget → ~telebuffette	S110 petit-sauget → ~telebuffette
+montchavin/mont-blanc-7dab27-98	3675	Mont Blanc	213	S182 petit-sauget → petit-sauget	S182 petit-sauget → petit-sauget
+montchavin/mont-blanc-7dab27-100	3675	Mont Blanc	165	B175 petit-sauget → ~coches	B174 petit-sauget → ~coches
+montchavin/mont-blanc-592479-0	3675	Mont Blanc	206	S100 lac-noir → telebuffette	S100 lac-noir → telebuffette
+montchavin/mont-blanc-592479-9	3675	Mont Blanc	269	B038 lac-noir → ~telebuffette	B038 lac-noir → ~telebuffette
+montchavin/mont-blanc-592479-18	3675	Mont Blanc	131	B038 lac-noir → ~telebuffette	B038 lac-noir → ~telebuffette
+montchavin/mont-blanc-4662bc-0	3675	Mont Blanc	224	B051 lac-noir → ~telebuffette	B051 lac-noir → ~telebuffette
+montchavin/mont-blanc-03e140-0	3675	Mont Blanc	178	B121 petit-sauget → montchavin	B121 petit-sauget → montchavin
+montchavin/mont-blanc-700a82-0	3675	Mont Blanc	313	S100 lac-noir → telebuffette	S100 lac-noir → telebuffette
+montchavin/mont-blanc-700a82-8	3675	Mont Blanc	68	B144 coches → montchavin	B143 coches → montchavin
+montchavin/mont-blanc-700a82-10	3675	Mont Blanc	644	B122 petit-sauget → montchavin	B124 coches → montchavin
+montchavin/mont-blanc-49206e-12	3675	Mont Blanc	479	B122 petit-sauget → montchavin	B122 petit-sauget → montchavin
+montchavin/mont-blanc-49206e-19	3675	Mont Blanc	269	B123 petit-sauget → coches	B123 petit-sauget → coches
+montchavin/montchavin-a10339-0	3676	Montchavin	96	B037 montchavin → patinoire	B037 montchavin → patinoire
+montchavin/montchavin-a10339-5	3676	Montchavin	56	B037 montchavin → patinoire	B037 montchavin → patinoire
+montchavin/montchavin-a10339-7	3676	Montchavin	305	B078 montchavin → patinoire	B078 montchavin → patinoire
+montchavin/montchavin-a10339-12	3676	Montchavin	491	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/montchavin-a10339-27	3676	Montchavin	70	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/montchavin-a10339-29	3676	Montchavin	291	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/montchavin-a10339-30	3676	Montchavin	239	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/mouflon-edf897-0	3677	Mouflon	323	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/myrtilles-121832-0	3678	Myrtilles	665	S111 pierres-blanches → ~lac-noir	S111 pierres-blanches → ~lac-noir
+montchavin/myrtilles-121832-14	3678	Myrtilles	49	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/myrtilles-121832-15	3678	Myrtilles	210	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/pelees-ce589a-0	3679	Pelées	704	S112 pierres-blanches → pierres-blanches	S112 pierres-blanches → pierres-blanches
+montchavin/pelees-ce589a-28	3679	Pelées	78	B052 pierres-blanches → vanoise-express	B052 pierres-blanches → vanoise-express
+montchavin/pierres-blanches-6da38e-0	3680	Pierres Blanches	408	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/pierres-blanches-6da38e-9	3680	Pierres Blanches	492	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/pierres-blanches-6da38e-32	3680	Pierres Blanches	352	S112 pierres-blanches → pierres-blanches	S112 pierres-blanches → pierres-blanches
+montchavin/pierres-blanches-6da38e-47	3680	Pierres Blanches	690	S113 pierres-blanches → ~telebuffette	S113 pierres-blanches → ~telebuffette
+montchavin/plan-bois-d921c7-0	3681	Plan Bois	309	S114 ecureuils → ecureuils	S114 ecureuils → ecureuils
+montchavin/plan-bois-d921c7-2	3681	Plan Bois	114	S114 ecureuils → ecureuils	S114 ecureuils → ecureuils
+montchavin/replat-faf259-0	3682	Replat	384	S115 salla → replat	S115 salla → replat
+montchavin/replat-faf259-14	3682	Replat	58	S115 salla → replat	S115 salla → replat
+montchavin/replat-faf259-18	3682	Replat	284	B098 salla → salla	B098 salla → salla
+montchavin/replat-faf259-30	3682	Replat	43	S099 replat → crozats	S099 replat → crozats
+montchavin/retour-lac-noir-121832-22	3683	Retour Lac Noir	117	S105 pierres-blanches → ~lac-noir	S105 pierres-blanches → ~lac-noir
+montchavin/riders-nation-riders-0	11042	Riders Nation	663	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/route-des-bauches-84d758-0	3684	Route des Bauches	2320	S117 replat → vanoise-express	S117 replat → vanoise-express
+montchavin/route-des-bauches-84d758-131	3684	Route des Bauches	1088	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/route-des-bauches-e35f4f-0	3684	Route des Bauches	84	S110 petit-sauget → ~telebuffette	S110 petit-sauget → ~telebuffette
+montchavin/route-des-bauches-e35f4f-2	3684	Route des Bauches	490	B163 petit-sauget → telebuffette	B162 petit-sauget → telebuffette
+montchavin/salla-9aaddc-0	3685	Salla	289	S118 salla → salla	S118 salla → salla
+montchavin/stade-de-la-buffette-280381-0	3686	Stade de la Buffette	678	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/stade-leschaux-leschaux-0	71744	Stade Leschaux	529	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/teppes-ced64e-0	3687	Teppes	183	S107 crozats → inversens	S107 crozats → inversens
+montchavin/teppes-ced64e-3	3687	Teppes	1025	S119 crozats → crozats	S119 crozats → crozats
+montchavin/link-d407b7-0			108	S112 pierres-blanches → pierres-blanches	S112 pierres-blanches → pierres-blanches
+montchavin/link-d407b7-6			36	S112 pierres-blanches → pierres-blanches	S112 pierres-blanches → pierres-blanches
+montchavin/link-1f2287-6			123	S097 bauches → bauches	S097 bauches → bauches
+montchavin/link-dcf1ef-2			31	B176 plan-leschaux → salla	B175 plan-leschaux → salla
+montchavin/link-711e69-1			68	S179 pierres-blanches → dos-rond	S179 pierres-blanches → dos-rond
+montchavin/link-bc39ef-0			57	S179 pierres-blanches → dos-rond	S179 pierres-blanches → dos-rond
+montchavin/link-bc39ef-1			91	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/link-a96664-2			32	S183 petits-loups → petits-loups	S183 petits-loups → petits-loups
+montchavin/link-eb971a-0			33	S098 lac-noir → bijolin	S098 lac-noir → bijolin
+montchavin/link-18a083-1			28	S178 patinoire → ~coches	S178 patinoire → ~coches
+montchavin/link-18a083-3			29	S178 patinoire → ~coches	S178 patinoire → ~coches
+montchavin/link-18a083-4			20	S180 coches → lac-noir	S180 coches → lac-noir
+montchavin/link-18a083-5			40	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/link-18a083-7			17	S104 lac-noir → ~telebuffette	S104 lac-noir → ~telebuffette
+montchavin/link-18a083-9			10	B147 coches → ~telebuffette	B146 coches → ~telebuffette
+montchavin/link-33357b-1			92	S178 patinoire → ~coches	S178 patinoire → ~coches
+montchavin/link-33357b-4			33	B182 patinoire → ~coches	B181 patinoire → ~coches
+montchavin/link-3377bb-0			63	S181 patinoire → patinoire	S181 patinoire → patinoire
+montchavin/link-3377bb-2			56	B177 patinoire → ~coches	B176 patinoire → ~coches
+montchavin/link-92e5a7-1			17	S181 patinoire → patinoire	S181 patinoire → patinoire
+montchavin/link-ed17fd-0			70	S182 petit-sauget → petit-sauget	S182 petit-sauget → petit-sauget
+montchavin/link-ed17fd-5			36	S182 petit-sauget → petit-sauget	S182 petit-sauget → petit-sauget
+montchavin/link-71c597-0			39	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/link-f302a2-3			30	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/link-36ae5a-9			16	S098 lac-noir → bijolin	B066 pierres-blanches → bijolin
+montchavin/link-a7f024-0			135	S109 vanoise-peisey → montchavin	S109 vanoise-peisey → montchavin
+montchavin/link-9252b6-0			39	B183 sucette → montchavin	B182 sucette → montchavin
+montchavin/link-b37a29-0			23	B145 montchavin → vanoise-express	B144 montchavin → vanoise-express
+montchavin/link-966e09-1			40	S177 sucette → coches	S177 sucette → coches
+montchavin/link-coches-walk-0			215	S177 sucette → coches	S177 sucette → coches
+montchavin/link-montchavin-front-0			215	B184 sucette → montchavin	B183 sucette → montchavin
+montchavin/link-return-0			39	S177 sucette → coches	S177 sucette → coches
+montchavin/link-croix-0			11	B195 replat → crozats	S119 crozats → crozats
+montchavin/link-bauches-0			19	B191 bauches → crozats	B190 bauches → crozats
+montchavin/link-salla-0			34	S118 salla → salla	S118 salla → salla
+montchavin/link-salla-exit-0			33	S029 salla → ~belle-plagne	S029 salla → ~belle-plagne
+montchavin/link-cross-in-0			63	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/link-cross-out-0			95	S153 plan-leschaux → plan-leschaux	S153 plan-leschaux → plan-leschaux
+montchavin/link-plan-apron-0			31	B192 lac-noir → ~lac-noir	B191 lac-noir → ~lac-noir
+montchavin/link-plan-return-0			172	B178 ecureuils → petits-loups	B177 ecureuils → petits-loups
+montchavin/link-petits-loups-0			17	S183 petits-loups → petits-loups	S183 petits-loups → petits-loups
+montchavin/link-petits-loups-1			46	B146 petits-loups → ecureuils	B145 petits-loups → ecureuils
+montchavin/link-pierre-0			116	S103 pierres-blanches → vanoise-express	S103 pierres-blanches → vanoise-express
+montchavin/link-leschaux-0			28	B193 pierres-blanches → plan-leschaux	B192 pierres-blanches → plan-leschaux
+montchavin/link-leschaux-dos-0			197	S102 replat → plan-leschaux	S102 replat → plan-leschaux
+montchavin/link-patinoire-1			98	S182 petit-sauget → petit-sauget	S182 petit-sauget → petit-sauget
+montchavin/link-patinoire-pen-0			59	B164 petit-sauget → patinoire	B163 petit-sauget → patinoire
+montchavin/link-sauget-1			71	B079 petit-sauget → montchavin	B079 petit-sauget → montchavin
+montchavin/link-snow-front-0			34	S100 lac-noir → telebuffette	S100 lac-noir → telebuffette
+montchavin/link-snow-front-1			34	S184 coches → plan-bois	S184 coches → plan-bois
+montchavin/link-lac-noir-return-0			53	B147 coches → ~telebuffette	B146 coches → ~telebuffette
+montchavin/link-buffette-out-0			90	B125 coches → montchavin	B124 coches → montchavin
+montchavin/link-buffette-top-0			57	B185 telebuffette → ~telebuffette	B184 telebuffette → ~telebuffette
+montchavin/link-peisey-0			54	S186 vanoise-express → vanoise-peisey	S186 vanoise-express → vanoise-peisey
+montalbert/adrets-be7e35-0	3707	Adrets	265	B165 adrets → adrets	B164 adrets → adrets
+montalbert/adrets-be7e35-14	3707	Adrets	431	S050 grenouilles → roche	S050 grenouilles → roche
+montalbert/adrets-be7e35-40	3707	Adrets	395	B166 grenouilles → adrets	B165 grenouilles → adrets
+montalbert/adrets-be7e35-54	3707	Adrets	34	S050 grenouilles → roche	S050 grenouilles → roche
+montalbert/adrets-be7e35-56	3707	Adrets	23	S187 grenouilles → envers	S187 grenouilles → envers
+montalbert/bois-croizelin-f036d6-0	3708	Bois Croizelin	77	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/bois-croizelin-f036d6-4	3708	Bois Croizelin	69	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/bois-croizelin-f036d6-6	3708	Bois Croizelin	136	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/bois-croizelin-f036d6-10	3708	Bois Croizelin	610	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/bois-croizelin-f036d6-29	3708	Bois Croizelin	745	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/bovet-cb07c1-0	3709	Bovet	328	S122 adrets → grangette	S122 adrets → grangette
+montalbert/ecole-montalbert-c697e2-1	3710	École Montalbert	254	S123 tk-montalbert → tk-montalbert	S123 tk-montalbert → tk-montalbert
+montalbert/fornelet-4d6d96-0	3711	Fornelet	213	S128 adrets → gentil	S128 adrets → gentil
+montalbert/fornelet-4d6d96-1	3711	Fornelet	104	S128 adrets → gentil	S128 adrets → gentil
+montalbert/fornelet-4d6d96-3	3711	Fornelet	143	S129 adrets → gentil	S129 adrets → gentil
+montalbert/fornelet-4d6d96-8	3711	Fornelet	29	S128 adrets → gentil	S128 adrets → gentil
+montalbert/fornelet-547a61-0	3711	Fornelet	265	S124 grangette → grangette	S124 grangette → grangette
+montalbert/fornelet-547a61-4	3711	Fornelet	12	S122 adrets → grangette	S122 adrets → grangette
+montalbert/fornelet-bas-3e1f75-0	12082	Fornelet Bas	227	S125 grangette → grangette	S125 grangette → grangette
+montalbert/fornelet-bas-3e1f75-6	12082	Fornelet Bas	282	S125 grangette → grangette	S125 grangette → grangette
+montalbert/gentil-5a9e04-1	3712	Gentil	75	S126 gentil → gentil	S126 gentil → gentil
+montalbert/gentil-5a9e04-5	3712	Gentil	203	S128 adrets → gentil	S128 adrets → gentil
+montalbert/gentil-5a9e04-14	3712	Gentil	80	S126 gentil → gentil	S126 gentil → gentil
+montalbert/gentil-5a9e04-16	3712	Gentil	285	B126 gentil → grangette	B125 gentil → grangette
+montalbert/gentil-5a9e04-24	3712	Gentil	341	S134 grangette → grangette	S134 grangette → grangette
+montalbert/gentil-895c76-4	3712	Gentil	59	B127 grangette → grangette	B126 grangette → grangette
+montalbert/gentil-bfe360-1	3712	Gentil	143	S131 grangette → tk-montalbert	S131 grangette → tk-montalbert
+montalbert/gentil-c08dc2-0	3712	Gentil	385	S126 gentil → gentil	S126 gentil → gentil
+montalbert/grenouilles-ac4750-0	3713	Grenouilles	1277	S127 adrets → adrets	S127 adrets → adrets
+montalbert/jarsey-jarsey-0	71375	Jarsey	215	S128 adrets → gentil	S128 adrets → gentil
+montalbert/lutins-f30fa1-0	3714	Lutins	89	S128 adrets → gentil	S128 adrets → gentil
+montalbert/lutins-f30fa1-4	3714	Lutins	362	S129 adrets → gentil	S129 adrets → gentil
+montalbert/maignonne-fa1453-0	3715	Maignonne	193	S130 adrets → gentil	S130 adrets → gentil
+montalbert/maignonne-fa1453-7	3715	Maignonne	159	S128 adrets → gentil	S128 adrets → gentil
+montalbert/montalbert-bas-2c90e4-0	12076	Montalbert Bas	289	S131 grangette → tk-montalbert	S131 grangette → tk-montalbert
+montalbert/montalbert-haut-f22f24-0	3716	Montalbert Haut	662	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/montalbert-haut-f22f24-29	3716	Montalbert Haut	256	B005 adrets → gentil	B005 adrets → gentil
+montalbert/montalbert-haut-f22f24-65	3716	Montalbert Haut	395	S128 adrets → gentil	S128 adrets → gentil
+montalbert/montalbert-haut-f22f24-117	3716	Montalbert Haut	36	S128 adrets → gentil	S128 adrets → gentil
+montalbert/montalbert-haut-f22f24-120	3716	Montalbert Haut	164	S128 adrets → gentil	S128 adrets → gentil
+montalbert/montalbert-haut-f22f24-122	3716	Montalbert Haut	408	B003 adrets → grangette	B003 adrets → grangette
+montalbert/montalbert-haut-f22f24-143	3716	Montalbert Haut	125	B001 adrets → gentil	B001 adrets → gentil
+montalbert/montalbert-haut-f22f24-152	3716	Montalbert Haut	136	B003 adrets → grangette	B003 adrets → grangette
+montalbert/montalbert-haut-f22f24-157	3716	Montalbert Haut	366	B003 adrets → grangette	B003 adrets → grangette
+montalbert/montalbert-haut-f22f24-168	3716	Montalbert Haut	266	S132 grangette → tk-montalbert	S132 grangette → tk-montalbert
+montalbert/montalbert-haut-f22f24-174	3716	Montalbert Haut	415	S132 grangette → tk-montalbert	S132 grangette → tk-montalbert
+montalbert/montalbert-haut-f22f24-193	3716	Montalbert Haut	122	B099 grangette → tk-montalbert	B099 grangette → tk-montalbert
+montalbert/mur-des-adrets-65a2bb-0	3717	Mur des Adrets	289	S050 grenouilles → roche	S050 grenouilles → roche
+montalbert/plantes-d0c15e-0	3718	Plantés	207	S122 adrets → grangette	S122 adrets → grangette
+montalbert/plantes-d0c15e-4	3718	Plantés	98	S122 adrets → grangette	S122 adrets → grangette
+montalbert/plantes-d0c15e-6	3718	Plantés	352	S134 grangette → grangette	S134 grangette → grangette
+montalbert/prajourdan-ab0774-0	3719	Prajourdan	136	B186 adrets → grenouilles	B185 adrets → grenouilles
+montalbert/prajourdan-ab0774-9	3719	Prajourdan	148	S050 grenouilles → roche	S050 grenouilles → roche
+montalbert/pralioud-fee48c-0	3720	Pralioud	803	S130 adrets → gentil	S130 adrets → gentil
+montalbert/pralioud-fee48c-43	3720	Pralioud	97	S129 adrets → gentil	S129 adrets → gentil
+montalbert/pralioud-fee48c-48	3720	Pralioud	288	S129 adrets → gentil	S129 adrets → gentil
+montalbert/pralioud-fee48c-66	3720	Pralioud	107	B001 adrets → gentil	B001 adrets → gentil
+montalbert/pralioud-fee48c-82	3720	Pralioud	174	B001 adrets → gentil	B001 adrets → gentil
+montalbert/pralioud-fee48c-89	3720	Pralioud	272	S128 adrets → gentil	S128 adrets → gentil
+montalbert/pralioud-fee48c-100	3720	Pralioud	174	B002 adrets → gentil	B002 adrets → gentil
+montalbert/pralioud-fee48c-109	3720	Pralioud	381	B002 adrets → gentil	B002 adrets → gentil
+montalbert/pralioud-fee48c-123	3720	Pralioud	62	S128 adrets → gentil	S128 adrets → gentil
+montalbert/pralioud-fee48c-127	3720	Pralioud	8	B000 adrets → grangette	B000 adrets → grangette
+montalbert/pralioud-fee48c-128	3720	Pralioud	58	S124 grangette → grangette	S124 grangette → grangette
+montalbert/pravendue-1fe532-0	3721	Pravendue	98	S137 grenouilles → tk-montalbert	S137 grenouilles → tk-montalbert
+montalbert/pravendue-1fe532-4	3721	Pravendue	2139	S137 grenouilles → tk-montalbert	S137 grenouilles → tk-montalbert
+montalbert/pravendue-1fe532-50	3721	Pravendue	193	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/pravendue-1fe532-54	3721	Pravendue	404	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/pravendue-1fe532-64	3721	Pravendue	253	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/roclisse-aca7c2-0	3722	Roclisse	249	B003 adrets → grangette	B003 adrets → grangette
+montalbert/roclisse-aca7c2-5	3722	Roclisse	193	S122 adrets → grangette	S122 adrets → grangette
+montalbert/roclisse-aca7c2-14	3722	Roclisse	424	S138 adrets → tk-montalbert	S138 adrets → tk-montalbert
+montalbert/stade-de-montalbert-fc73b7-0	3723	Stade de Montalbert	222	S122 adrets → grangette	S122 adrets → grangette
+montalbert/stade-de-montalbert-fc73b7-6	3723	Stade de Montalbert	286	S122 adrets → grangette	S122 adrets → grangette
+montalbert/stade-de-montalbert-fc73b7-13	3723	Stade de Montalbert	54	S122 adrets → grangette	S122 adrets → grangette
+montalbert/link-4fefd0-0			115	B006 adrets → gentil	B006 adrets → gentil
+montalbert/link-4fefd0-5			112	B007 adrets → gentil	B007 adrets → gentil
+montalbert/link-4fefd0-9			139	B006 adrets → gentil	B006 adrets → gentil
+montalbert/link-454ae5-0			69	B006 adrets → gentil	B006 adrets → gentil
+montalbert/link-038808-0			51	S128 adrets → gentil	S128 adrets → gentil
+montalbert/link-6b6cdb-0			47	B013 adrets → grangette	B013 adrets → grangette
+montalbert/link-248672-0			23	B008 adrets → grangette	B008 adrets → grangette
+montalbert/link-5faa5c-8			234	S128 adrets → gentil	S128 adrets → gentil
+montalbert/link-ab0774-18			116	S050 grenouilles → roche	S050 grenouilles → roche
+montalbert/link-6b156d-1			44	S189 montalbert → ~montalbert	S189 montalbert → ~montalbert
+montalbert/link-0308e7-1			30	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/link-2c90e4-9			26	S188 tk-montalbert → montalbert	S188 tk-montalbert → montalbert
+montalbert/link-b6010b-4			73	B026 grenouilles → tk-montalbert	B026 grenouilles → tk-montalbert
+montalbert/link-school-0			19	S121 adrets → tk-montalbert	S121 adrets → tk-montalbert
+montalbert/link-forecourt-0			58	B148 grangette → montalbert	B147 grangette → montalbert
+montalbert/link-adrets-0			23	B128 grenouilles → adrets	B127 grenouilles → adrets
+montalbert/link-montalbert-front-0			53	B179 tk-montalbert → tk-montalbert	B178 tk-montalbert → tk-montalbert

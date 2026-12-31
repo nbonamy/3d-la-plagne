@@ -1,0 +1,90 @@
+stop	id	bulletin	boarding	exit	skis	board
+aollets	centre/rm-aollets	11132	Aollets	centre/link-9c305c-2	S011 chevrette	S011 chevrette
+bergerie	centre/rm-bergerie	11133	Bergerie	centre/link-3820d7-6	S007 dou-du-praz	S007 dou-du-praz
+biquet	centre/rm-biquet	11134	Biquet	centre/biquet-fc1a26-1	S001 biquet	S001 biquet
+boulevard	centre/rm-boulevard	11135	Boulevard	centre/boulevard-18960e-2	S002 france	S002 france
+chevrette	centre/rm-chevrette	11136	Chevrette	centre/chevrette-8c1542-0	S006 chevrette	S006 chevrette
+colorado	centre/rm-colorado	11137	Colorado	centre/puy-du-fou-112c62-1	S158 indiens	S158 indiens
+dou-du-praz	centre/rm-dou-du-praz	11138	Dou du Praz	centre/dou-du-praz-ba3a2f-0	S008 bergerie	S008 bergerie
+france	centre/rm-france	11139	France	centre/link-edb150-1	S000 verdons-sud	S000 verdons-sud
+funiplagne	centre/rm-funiplagne	11140	Funiplagne Grande Rochette uphill	centre/mira-b677e3-0	S159 indiens	S159 indiens
+~funiplagne	centre/rm-funiplagne	11140	Funiplagne Grande Rochette downhill	aime/mont-st-sauveur-f8c577-32	S160 funiplagne	S160 funiplagne
+indiens	centre/rm-indiens	11144	Indiens	centre/indiens-indian-0	S010 indiens	S010 indiens
+lovatiere	centre/rm-lovatiere	11143	Lovatière	centre/link-rochette-0	S009 verdons-sud	S009 verdons-sud
+melezes	centre/rm-melezes	11141	Mélèzes	centre/boulevard-a3c7d0-9	S058 aime-la-plagne	S058 aime-la-plagne
+solu	centre/rm-solu	11153	Solu	centre/ecartee-3d107f-9	S161 solu	S161 solu
+telebus	centre/rm-telebus	11142	Télébus uphill	centre/link-villages-upper-1	S162 indiens	S162 indiens
+~telebus	centre/rm-telebus	11142	Télébus downhill	centre/link-telebus-1	S014 bergerie	S014 bergerie
+ange	bellecote/rm-ange	3612	Ange	bellecote/arpette-7dabf9-2	S096 crozats	S096 crozats
+arpette	bellecote/rm-arpette	3613	Arpette	bellecote/arpette-7dabf9-0	S163 ourson	S163 ourson
+tapis-belle-plagne	bellecote/rm-tapis-belle-plagne	3615	Tapis Belle Plagne	bellecote/belle-plagne-debutant-3faa83-1	S026 quillis	S026 quillis
+belle-plagne	bellecote/rm-belle-plagne	3614	Belle Plagne uphill	bellecote/link-bell-terrace-2	S164 ourson	S164 ourson
+~belle-plagne	bellecote/rm-belle-plagne	3614	Belle Plagne downhill	bellecote/link-bell-steps-2	S024 ange	S024 ange
+blanchets	bellecote/rm-blanchets	3616	Blanchets	bellecote/blanchets-0731e7-7	S025 belle-plagne	S025 belle-plagne
+carella	bellecote/rm-carella	3617	Carella	bellecote/link-carella-0	S095 rossa	S095 rossa
+col-de-forcle	bellecote/rm-col-de-forcle	3618	Col de Forcle	bellecote/ours-d19bf1-7	S020 bergerie	S020 bergerie
+colosses	bellecote/rm-colosses	3619	Colosses	bellecote/link-colosses-0	S165 belle-plagne	S165 belle-plagne
+inversens	bellecote/rm-inversens	3620	Inversens	bellecote/link-91636f-3	S030 inversens	S030 inversens
+ourson	bellecote/rm-ourson	3621	Ourson	bellecote/ourson-a2fd12-12	S037 tyrolien	S037 tyrolien
+plateau-de-carella	bellecote/rm-plateau-de-carella	3622	Plateau de Carella	bellecote/levasset-haut-01ae69-55	S033 carella	S033 carella
+quillis	bellecote/rm-quillis	3623	Quillis	bellecote/blanchets-0731e7-0	S039 quillis	S039 quillis
+roche-de-mio-1	bellecote/rm-roche-de-mio-1	72059	Roche de Mio 1 uphill	bellecote/ours-d19bf1-1	S028 dou-du-praz	S028 dou-du-praz
+~roche-de-mio-1	bellecote/rm-roche-de-mio-1	72059	Roche de Mio 1 downhill	bellecote/link-bell-forecourt-3	S013 funiplagne	S013 funiplagne
+roche-de-mio-2	bellecote/rm-roche-de-mio-2	72060	Roche de Mio 2 uphill	bellecote/link-mio-hub-0	S041 quillis	S041 quillis
+~roche-de-mio-2	bellecote/rm-roche-de-mio-2	72060	Roche de Mio 2 downhill	bellecote/link-forcle-top-1	S166 carella	S166 carella
+tyrolien	bellecote/rm-tyrolien	3625	Tyrolien	bellecote/lognan-d1ca28-18	S034 inversens	S034 inversens
+aime-la-plagne	aime/rm-aime-la-plagne	11205	Aime La Plagne	aime/link-aime-ecole-0	S048 aime-la-plagne	S048 aime-la-plagne
+becoin	aime/rm-becoin	11206	Bécoin	aime/pavane-7b77a0-0	S053 cretes	S053 cretes
+cretes	aime/rm-cretes	11207	Crêtes	aime/gavotte-580957-1	S167 becoin	S167 becoin
+dromadaire	aime/rm-dromadaire	11208	Dromadaire	aime/sapins-420d41-1	S069 dromadaire	S069 dromadaire
+golf	aime/rm-golf	11210	Golf	aime/golf-a6fde3-3	S168 dromadaire	S168 dromadaire
+plagne-1800	aime/rm-plagne-1800	11211	Plagne 1800	aime/link-front-0	S047 plagne-1800	S047 plagne-1800
+praconduit	aime/rm-praconduit	11212	Praconduit	aime/praconduit-30b211-1	S061 aime-la-plagne	S061 aime-la-plagne
+stade	aime/rm-stade	11214	Stade	aime/ecole-aime-2000-ec7828-3	S169 stade	S169 stade
+telemetro	aime/rm-telemetro	11215	Télémétro uphill	aime/link-telemetro-upper-2	S170 indiens	S170 indiens
+~telemetro	aime/rm-telemetro	11215	Télémétro downhill	aime/link-telemetro-2	S065 becoin	S065 becoin
+chalet-de-bellecote	live/rm-chalet-de-bellecote	3635	Chalet de Bellecôte	live/frete-c27809-1	S070 glaciers-2	S070 glaciers-2
+glaciers-1	live/rm-glaciers-1	12837	Glaciers 1 uphill	live/frete-c27809-10	S171 carella	S171 carella
+~glaciers-1	live/rm-glaciers-1	12864	Glaciers 1 downhill	live/link-mio-return-0	S172 glaciers-1	S172 glaciers-1
+glaciers-2	live/rm-glaciers-2	12865	Glaciers 2 uphill	live/combe-81729a-1	S071 glaciers-2	S071 glaciers-2
+~glaciers-2	live/rm-glaciers-2	12865	Glaciers 2 downhill	live/link-col-3	S173 glaciers-2	S173 glaciers-2
+aiglon	champagny/rm-aiglon	3656	Aiglon	champagny/bergerie-be87b5-1	S076 aiglon	S076 aiglon
+borseliers-3	champagny/rm-borseliers-3	3657	Borseliers III	champagny/link-bdfb33-2	S174 champagny	S174 champagny
+borseliers	champagny/rm-borseliers	3658	Borseliers	champagny/borseliers-11f8fd-4	S077 borseliers	S077 borseliers
+champagny	champagny/rm-champagny	3659	Champagny uphill	champagny/bouquetins-36947f-0	S086 champagny	S086 champagny
+~champagny	champagny/rm-champagny	3659	Champagny downhill	champagny/link-le-planay-1	S175 champagny	S175 champagny
+eterlou	champagny/rm-eterlou	3660	Éterlou	champagny/eterlou-5809a6-1	S176 aiglon	S176 aiglon
+rossa	champagny/rm-rossa	3661	Rossa	champagny/crepines-a233da-0	S081 rossa	S081 rossa
+verdons-sud	champagny/rm-verdons-sud	3662	Verdons Sud	champagny/link-962f1e-2	S078 verdons-sud	S078 verdons-sud
+bauches	montchavin/rm-bauches	3688	Bauches	montchavin/link-1f2287-6	S072 glaciers-1	S072 glaciers-1
+bijolin	montchavin/rm-bijolin	3689	Bijolin	montchavin/mont-blanc-d5932f-10	S098 lac-noir	S098 lac-noir
+coches	montchavin/rm-coches	3690	Coches uphill	montchavin/link-18a083-4	S177 sucette	S177 sucette
+~coches	montchavin/rm-coches	3690	Coches downhill	montchavin/link-montchavin-front-0	S178 patinoire	S178 patinoire
+crozats	montchavin/rm-crozats	3691	Crozats	montchavin/barrieres-965127-0	S099 replat	S099 replat
+dos-rond	montchavin/rm-dos-rond	3692	Dos Rond	montchavin/mont-blanc-d5932f-1	S179 pierres-blanches	S179 pierres-blanches
+ecureuils	montchavin/rm-ecureuils	3693	Écureuils	montchavin/plan-bois-d921c7-0	S114 ecureuils	S114 ecureuils
+lac-noir	montchavin/rm-lac-noir	3694	Lac Noir uphill	montchavin/bijolin-36ae5a-2	S180 coches	S180 coches
+~lac-noir	montchavin/rm-lac-noir	3694	Lac Noir downhill	montchavin/link-lac-noir-return-0	S105 pierres-blanches	S105 pierres-blanches
+montchavin	montchavin/rm-montchavin	3695	Montchavin	montchavin/montchavin-a10339-0	S109 vanoise-peisey	S109 vanoise-peisey
+patinoire	montchavin/rm-patinoire	3696	Patinoire	montchavin/link-33357b-1	S181 patinoire	S181 patinoire
+petit-sauget	montchavin/rm-petit-sauget	3697	Petit Sauget	montchavin/mont-blanc-7dab27-96	S182 petit-sauget	S182 petit-sauget
+petits-loups	montchavin/rm-petits-loups	3698	Petits Loups	montchavin/link-a96664-2	S183 petits-loups	S183 petits-loups
+pierres-blanches	montchavin/rm-pierres-blanches	3699	Pierres Blanches	montchavin/link-pierre-0	S112 pierres-blanches	S112 pierres-blanches
+plan-bois	montchavin/rm-plan-bois	3700	Plan Bois	montchavin/mont-blanc-7dab27-30	S184 coches	S184 coches
+plan-leschaux	montchavin/rm-plan-leschaux	3701	Plan Leschaux	montchavin/link-cross-in-0	S102 replat	S102 replat
+replat	montchavin/rm-replat	3702	Replat	montchavin/replat-faf259-30	S115 salla	S115 salla
+salla	montchavin/rm-salla	3703	Salla	montchavin/link-salla-exit-0	S118 salla	S118 salla
+sucette	montchavin/rm-sucette	3704	Sucette de Montchavin	montchavin/link-966e09-1	S185 sucette	S185 sucette
+telebuffette	montchavin/rm-telebuffette	3705	Télébuffette uphill	montchavin/link-buffette-top-0	S100 lac-noir	S100 lac-noir
+~telebuffette	montchavin/rm-telebuffette	3705	Télébuffette downhill	montchavin/link-snow-front-1	S104 lac-noir	S104 lac-noir
+vanoise-express	montchavin/rm-vanoise-express	3706	Vanoise Express · Montchavin	montchavin/link-peisey-0	S103 pierres-blanches	S103 pierres-blanches
+vanoise-peisey	montchavin/rm-vanoise-peisey	10221	Vanoise Express · Peisey	montchavin/link-f302a2-3	S186 vanoise-express	S186 vanoise-express
+adrets	montalbert/rm-adrets	3724	Adrets	montalbert/link-0308e7-1	S046 becoin	S046 becoin
+envers	montalbert/rm-envers	11209	Envers	aime/pavane-7b77a0-29	S187 grenouilles	S187 grenouilles
+gentil	montalbert/rm-gentil	3725	Gentil	montalbert/gentil-5a9e04-1	S126 gentil	S126 gentil
+grangette	montalbert/rm-grangette	3726	Grangette	montalbert/pralioud-fee48c-128	S122 adrets	S122 adrets
+grenouilles	montalbert/rm-grenouilles	3727	Grenouilles	montalbert/prajourdan-ab0774-9	S135 grenouilles	S135 grenouilles
+montalbert	montalbert/rm-montalbert	3728	Montalbert uphill	montalbert/link-6b156d-1	S188 tk-montalbert	S188 tk-montalbert
+~montalbert	montalbert/rm-montalbert	3728	Montalbert downhill	montalbert/link-montalbert-front-0	S189 montalbert	S189 montalbert
+tk-montalbert	montalbert/rm-tk-montalbert	3729	Téléski Montalbert	montalbert/ecole-montalbert-c697e2-1	S121 adrets	S121 adrets
+roche	montalbert/rm-roche	11213	Roche	aime/golf-5fdfac-0	S045 dromadaire	S045 dromadaire

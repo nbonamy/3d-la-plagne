@@ -1,0 +1,65 @@
+"""Grande Rochette and Les Verdons to Centre, Villages and Soleil."""
+services = {
+    11132: ('aollets', 'Aollets', '2114e2'),
+    11133: ('bergerie', 'Bergerie', 'b0de61'),
+    11134: ('biquet', 'Biquet', 'de7e02'),
+    11135: ('boulevard', 'Boulevard', '328bfd'),
+    11136: ('chevrette', 'Chevrette', 'db6b5a'),
+    11137: ('colorado', 'Colorado', '03f117'),
+    11138: ('dou-du-praz', 'Dou du Praz', '7e7773'),
+    11139: ('france', 'France', 'd82dfa'),
+    11140: ('funiplagne', 'Funiplagne Grande Rochette', 'bf8e04'),
+    11144: ('indiens', 'Indiens', 'carpet'),
+    11143: ('lovatiere', 'Lovatière', '9a6bf6'),
+    11141: ('melezes', 'Mélèzes', '0e9b9c'),
+    11153: ('solu', 'Solu', '177794'),
+    11142: ('telebus', 'Télébus', 'fdaace'),
+}
+trails = {
+    11108: ('Banzaï', 'c9e6e3'),
+    11110: ('Biquet', 'fc1a26:1:6'),
+    11112: ('Boulevard', '18960e:2:11 5b5d14 a3c7d0:0:11 5fa170'),
+    11114: ('Bridge', 'f230a3:0:21 d8e7e4'),
+    11115: ('Capella', '988d6e'),
+    11116: ('Carina', '9d74ce'),
+    11117: ('Chevrette', '8c1542'),
+    11118: ('Dou du Praz', 'ba3a2f 379f3d'),
+    11119: ('Écartée', '6ccf1e 3d107f'),
+    11120: ('Frisbee', 'da2b34'),
+    11107: ('Indiens', 'indian'),
+    11121: ('Les Croes', '77aded:3:11'),
+    11122: ('Marie Chantal', 'f4ed3a'),
+    11123: ('Mira', 'b677e3:0:17'),
+    12080: ('Mira Bas', 'b677e3:17:77 66fed3 77aded:0:3'),
+    11124: ('Petite Rochette', '850061'),
+    11125: ('Puy du Fou', '112c62:1:31'),
+    11126: ('Ramy', 'ba6c35'),
+    11414: ('Rochette', '9edf5d'),
+    11128: ('Soleil', '30d5bd'),
+    11129: ('Trieuse Haut', '5a8fcd 9f4313 317097'),
+    11130: ('Vega', 'abc41c'),
+    11131: ('Verdons', 'bd3228'),
+    11096: ('Buffalo Kids', 'kids', 'green'),
+    11151: ('Buffalo Park', 'buffalo', 'blue'),
+    71748: ('Stade de la Chevrette', 'd778ba:0:8', 'blue'),
+    71747: ('Stade des Aollets', 'aolletsslalom', 'red'),
+    71745: ('Stade Plagne Villages', 'villagesslalom', 'blue'),
+}
+links = ('a3c7d0:11:12 f230a3:21:29 112c62:31:32 2c4689 9c65ca 3820d7:6:14 cfa8e3:3:5 17c8fd:0:1 '
+         'e20cc4 5b91ee 9c305c 006099 7e26f8:0:1 8dae22 c2e22d 3f70cc:0:3 3a9b7d '
+         'd998a0 edb150:1:5 e50cdf 27a0d1 2acada e22da8 49a94a 8120c4:0:1 bf9be6:0:2 '
+         '47cac9:0:3 962f1e:3:4 721dc6:1:8')
+# Survey references name a vertex. Interpolated centre lines are identified separately.
+extra = {
+    'indian': ('Indiens practice lane beside belt 74, below the end of Puy du Fou.',
+               [(-1786, -80), (-1790, -57), (-1798, -24), '112c62:34', '112c62:35', '112c62:36']),
+    'buffalo': ('Buffalo Park, on the western side of the upper Puy du Fou on the plan.',
+                ['112c62:3', (-1741, -1264), (-1786, -1252), (-1820, -1198), (-1836, -1124),
+                 (-1867, -1051), (-1850, -967), '112c62:11']),
+    'kids': ('Buffalo Kids beside the Bergerie arrival, bounding lines Écartée and Trieuse.',
+             ['3820d7:6', (-529, -319), '317097:1', (-552, -267), (-589, -234), '3d107f:2']),
+    'aolletsslalom': ('Seasonal Aollets training lane parallel to the upper tow.',
+                      ['9c305c:2', (-717, -917), (-724, -838), (-721, -748), 'b677e3:29']),
+    'villagesslalom': ('Seasonal village training lane on the open slope below Bridge.',
+                       ['f230a3:4', (-1169, -99), (-1218, -55), (-1251, -14), 'b677e3:60']),
+}

@@ -1,0 +1,16 @@
+{
+  "villages": [
+    
+  ],
+  "landmarks": [
+    {"at":[5685,-828],"model":"live","front":220,"name":"Live 3000","type":"summit","clearance":14,"distant":true,"photo":{"id":"live","name":"The red lookout","aim":[0,6.51,4.97],"detail":"Look to the right as you leave Glaciers 2"}},
+    {"at":[5554,-1034],"model":"cairn","front":5,"name":"La Combe","type":"summit","clearance":5},
+    {"at":[3808,-1501],"model":"hut","front":175,"name":"Col de la Chiaupe","type":"hut","clearance":14},
+    {"at":[3322,-681],"model":"terrace","front":20,"name":"Chalet de Bellecôte","type":"hut","clearance":15},
+    {"at":[3930,-1282],"model":"picnic","front":265,"name":"La Frête","type":"picnic","clearance":6}
+  ],
+  "features": [
+    {"at":[5684,-805],"model":"bridge","front":270,"name":"Découverte 3000","clearance":16,"distant":true},
+    {"at":[5659,-799],"model":"crystals","front":174,"name":"Les Creux de la Foudre","clearance":10,"distant":true}
+  ]
+}

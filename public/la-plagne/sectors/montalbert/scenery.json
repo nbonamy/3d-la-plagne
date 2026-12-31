@@ -1,0 +1,20 @@
+{
+  "villages": [[-4800,3344,242]],
+  "landmarks": [
+    {"at":[-4800,3344],"model":"residence","front":182,"name":"Plagne Montalbert","type":"village","clearance":32,"distant":true,"w":53,"d":13,"floors":5,"style":"gable"},
+    {"at":[-4985,3344],"model":"chapel","front":163,"name":"Chapelle de Montalbert","type":"hut","clearance":8,"distant":true},
+    {"at":[-3950,1283],"model":"terrace","front":54,"name":"Le Fornelet","type":"hut","clearance":17,"distant":true},
+    {"at":[-4124,1604],"model":"cairn","front":108,"name":"Tête du Fornelet","type":"summit","clearance":6},
+    {"at":[-4749,-1137],"model":"cairn","front":66,"name":"Mont Jovet","type":"summit","clearance":6,"distant":true},
+    {"at":[-5222,2304],"model":"hut","front":68,"name":"Le Gentil","type":"hut","clearance":13},
+    {"at":[-3711,1510],"model":"picnic","front":107,"name":"Les Grenouilles","type":"picnic","clearance":7}
+  ],
+  "features": [
+    {"at":[-4998,3184],"model":"residence","front":150,"clearance":25,"w":42,"d":11,"floors":4,"style":"gable"},
+    {"at":[-3862,1376],"model":"gnome","front":205,"clearance":5,"photo":{"id":"gnome","name":"The forest warden","aim":[0,2.36,1.19],"detail":"Right of Adrets, just below Le Fornelet"}},
+    {"at":[-4711,2073],"model":"gnome","front":46,"name":"Les Lutins","clearance":5},
+    {"at":[-4812,2122],"model":"mushrooms","front":129,"clearance":5},
+    {"at":[-4905,2070],"model":"gnome","front":8,"clearance":5,"blue":true},
+    {"model":"schoolBelt","at":[-4959.9,3306.4],"clearance":0,"source":"9cd6e343ffb146a9fa07766faa8f66e6d8af4280","path":[[-4953.5,3326.5],[-4966.4,3286.4]],"name":"École de ski"}
+  ]
+}

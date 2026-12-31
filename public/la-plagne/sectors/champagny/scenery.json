@@ -1,0 +1,22 @@
+{
+  "villages": [
+    [-576,-5495,332]
+  ],
+  "landmarks": [
+    {"at":[-576,-5495],"model":"residence","front":28,"name":"Champagny-en-Vanoise","type":"village","clearance":25,"distant":true,"w":42,"d":16,"floors":5,"style":"gable"},
+    {"at":[-520,-5801],"model":"church","front":69,"name":"Saint-Sigismond","type":"village","clearance":20,"distant":true},
+    {"at":[-483,-3664],"model":"terrace","front":60,"name":"Champagny","type":"hut","clearance":16},
+    {"at":[-400,-3486],"model":"hut","front":201,"name":"Les Borseliers","type":"hut"},
+    {"at":[179,-3518],"model":"hut","front":200,"name":"La Rossa","type":"hut"},
+    {"at":[-227,-3590],"model":"picnic","front":201,"name":"L’Aiglon","type":"picnic","clearance":6},
+    {"at":[-1999,-3529],"model":"cairn","front":77,"name":"Mont de la Guerre","type":"summit","clearance":6}
+  ],
+  "features": [
+    {"at":[-310,-5509],"model":"chapel","front":103,"clearance":6},
+    {"at":[-499,-5322],"model":"residence","front":216,"clearance":25,"distant":true,"w":38,"d":15,"floors":6,"style":"gable"},
+    {"at":[-662,-3378],"model":"chamois","front":352,"clearance":5,"photo":{"id":"chamois","name":"The wooden chamois","aim":[0,1.9,0.6],"detail":"Left on Bouquetins before Liaison Verdons"}},
+    {"at":[884,-2317],"model":"banner","front":340,"name":"Boardercross","clearance":7},
+    {"at":[770,-2462],"model":"banner","front":129,"clearance":6},
+    {"at":[685,-2597],"model":"banner","front":338,"clearance":6}
+  ]
+}
